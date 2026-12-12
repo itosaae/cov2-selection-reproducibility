@@ -1,12 +1,12 @@
 # Antibody CDR-L1 binding and affinity: data and models
 
-This research repository documents the 2025 sequence-based analysis of antibody binding to SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It provides the available original assay exports, processed training datasets, fitted models, held-out evaluation, and reference library predictions. The candidate shortlist is one downstream result.
+This research repository documents the sequence-based analysis of antibody binding to SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It provides publication copies of the available assay tables, processed training datasets, fitted models, held-out evaluation, and reference library predictions. The candidate shortlist is one downstream result.
 
 ## What to open
 
 | Resource | What is available |
 | --- | --- |
-| [SPR measurement exports](spr-measurement-exports/) | Original Excel exports for the three screen plates: binding, immobilization, and long/short analysis windows, with a run inventory. |
+| [SPR measurement exports](spr-measurement-exports/README.md) | Data tables for binding, immobilization, and long/short analysis windows, indexed by screen run. |
 | [Training datasets](training-datasets/) | [CoV-1 and CoV-2 binding labels for 505 variants](training-datasets/classification_training.json) and [CoV-2 measured K_D for 228 variants](training-datasets/affinity_training.json). |
 | [Fitted models](fitted-models/) | [Model guide](MODEL_CARD.md), [settings and coefficients](fitted-models/model_catalog.json), and [11 fitted pipelines](fitted-models/fitted_models.zip). |
 | [Held-out model evaluation](held-out-model-evaluation/) | [Performance metrics](held-out-model-evaluation/evaluation_metrics.json), [classification OOF predictions](held-out-model-evaluation/classification_oof.json), and [affinity OOF predictions](held-out-model-evaluation/affinity_oof.json). |
@@ -41,4 +41,4 @@ Each of five classifier families casts one vote when its CoV-2 classifier predic
 
 ## Scope and release status
 
-Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR Excel exports are original files, but they are not the instrument-native acquisition files. Numerical continuous-time traces and original prospective-validation files have not been verified. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
+Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
