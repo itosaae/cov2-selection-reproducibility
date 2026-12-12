@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source_files_sha256": {
+    "results/data_build/classification_response_positive_policy/classification_immob_gt350_response_policy.csv": "f7bbd5476ac7084e11672da9b5c7e82d5312e9a5e2d7f27f07e847bc2221fde6",
+    "results/classification/classifier_nested_oof_predictions.csv": "725604837026b522dfa401cc685cc3ca553c63aea82385411f11139224b5cd31",
+    "results/actual_kd_regression/actual_kd_nested_oof_by_repeat.csv": "3de25118af01cc8574bf5c52bb6e9fdeca6d445b5e7a2293bbc869eafc7a32ad",
+    "results/classification/classifier_pooled_metrics.csv": "d74858ea9890da4375f47c2fc0c9b107d2590d386d6bd7d1c047ce8cb508e538",
+    "results/actual_kd_regression/actual_kd_nested_cv_pooled_metrics.csv": "ffad29f8d7450cd4b46ef90a464e718d0a40c3928243c9d7ebf8bc183e8dbbe0",
+    "results/diversity_library_72000/diversity_inference_model_summary.csv": "8720be72a42b112b9ea0e825b232bd82ffdfe5e5d7d9cae0b62c3b204759235b",
+    "results/diversity_library_72000/final_models/Co1_additive_logistic.joblib": "36652db7bd357cc437e2e20fe6ba2044b17656ec12e17039c40819bb734415f8",
+    "results/diversity_library_72000/final_models/Co1_pairwise_logistic.joblib": "4e64177fc79734b26865c19ee42cde857016084c7560cea1cd935233a89fc122",
+    "results/diversity_library_72000/final_models/Co1_extra_trees.joblib": "159900a9560847cacb71d0ec0ac608618435ea7d916d807260482fa2af4b3d77",
+    "results/diversity_library_72000/final_models/Co1_xgboost.joblib": "9399b3415304218bf8d2fa8c3ea372cdb59f5d317f5c5aeae4403b968ee4b500",
+    "results/diversity_library_72000/final_models/Co1_rbf_svm.joblib": "e74f0ce596e4c7a60618a5508a4ac65d71862ec9915b3f8e085c6069e2eef3bb",
+    "results/diversity_library_72000/final_models/Co2_additive_logistic.joblib": "75fd376cc14c4fbc3ac1e4fd4c767d6755c77a02c39b2dde2e895b47f616ed79",
+    "results/diversity_library_72000/final_models/Co2_pairwise_logistic.joblib": "dd42995d0e7fcd38bde0297ecd850f9c9f91edb911bbedcce4119071d17ac28f",
+    "results/diversity_library_72000/final_models/Co2_extra_trees.joblib": "542ee4882aa76db0f7838d205f75361c009c73f94f2b8647e58df63167b92dcb",
+    "results/diversity_library_72000/final_models/Co2_xgboost.joblib": "39282684b336bcc54b2357b152effc85f5924c515d3e8d54d48c7e72ad42e248",
+    "results/diversity_library_72000/final_models/Co2_rbf_svm.joblib": "6060cc108ed499774293dd9886ccead9828fc8a95d213810b589af93a17f1e81",
+    "results/actual_kd_regression/actual_kd_rbf_svr_final.joblib": "041b2e6e93d2aab5d8984df6efb764a2a794a664f150e4404facc051543983b3"
+  },
+  "artifacts_sha256": {
+    "classification_training.json": "2c090d45c0f103213308b77bb5bc00474de380b3d7ae8f95501d6877d8abd480",
+    "classification_oof.json": "4dbd0b5967b311cc24b1ce43b3626a916a030210996f905929d73f77978d29ff",
+    "affinity_oof.json": "8a67e2df8d3b1644500a43af4d224ebcd2c9380c20ac000ce3f25eec4a972ecc",
+    "evaluation_metrics.json": "3694b5b3b391dca560494794ef6cc8bcb77dffdd4438f8d18fb50bc467d7e137",
+    "model_catalog.json": "b091c474cac10bae3d973b17bda196b2501db209c8a98a7daa6c2dbf3d528884",
+    "fitted_models.zip": "f68a4009d59f8e02010939f2bd2afd6a4093ffc27bc4ce0bf1493e60fab59f48"
+  }
+}
