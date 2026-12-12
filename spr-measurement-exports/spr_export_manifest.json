@@ -1,396 +1,1000 @@
 {
-  "workbooks_total": 15,
-  "assets": [
+  "scope": "Publication copies of tabular SPR exports; not instrument-native acquisition data.",
+  "workbooks_exported": 15,
+  "runs": [
     {
-      "assay_date": "2025-02-03",
+      "run_id": "run-01",
       "training_plate_index": 1,
-      "asset": "spr-exports-2025-02-03.zip",
-      "bytes": 120306272,
-      "sha256": "7bda2c2ef9a744fe0454c7fdd300f56fc9a4316996d8bf89ec82f75418f9f8ef",
-      "workbooks": [
+      "archive": "spr-screen-run-01.zip",
+      "bytes": 968448,
+      "sha256": "8395e9e735ac54953ad2efd98dd56eff83eec59098fb38512cec0dc60fbe71c5",
+      "workbook_exports": [
         {
-          "filename": "250203-KineticsCoV1 Lina.xlsx",
-          "kind": "CoV-1 kinetics",
-          "bytes": 30628441,
-          "sha256": "6d5b013d6a2b72d6eab68dc453645577f26c61823e32d44ab7e92f7b3cb7eefc",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov1-kinetics",
+          "tables": [
+            {
+              "file": "cov1-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1249,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 865,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 85,
+              "columns": 13,
+              "verified_numeric_cells": 82,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250203-KineticsCoV2 Lina.xlsx",
-          "kind": "CoV-2 kinetics",
-          "bytes": 23499782,
-          "sha256": "9102d915b019026277782663206eae08ea3e18c6841690f6c65657f14e01399e",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-kinetics",
+          "tables": [
+            {
+              "file": "cov2-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1279,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 895,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 145,
+              "columns": 13,
+              "verified_numeric_cells": 142,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250203-Capture Lina.xlsx",
-          "kind": "Capture / immobilization",
-          "bytes": 2188794,
-          "sha256": "33a63f9af93c681dc8f0779a84330c82a75ce6ce0eee5f6a4c09ae12d142fe80",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Report Point Immobilization",
-            "Quant"
+          "type": "capture-immobilization",
+          "tables": [
+            {
+              "file": "capture-immobilization/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 1,
+              "columns": 16,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 4,
+              "columns": 4,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 1,
+              "columns": 9,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 2,
+              "columns": 2,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 2,
+              "columns": 8,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-immobilization.tsv",
+              "source_sheet": "Report Point Immobilization",
+              "rows": 1155,
+              "columns": 9,
+              "verified_numeric_cells": 3072,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Immobilization",
-          "reported_sheet_rows_including_headers": 1155,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 8,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250203_longfull.xlsx",
-          "kind": "CoV-2 long-window export",
-          "bytes": 34500914,
-          "sha256": "5f010b55457e0c1f47772d851576280c3d649a3158d63db77064081056cdceb0",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-long-window",
+          "tables": [
+            {
+              "file": "cov2-long-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1314,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 930,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1248,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 125,
+              "columns": 13,
+              "verified_numeric_cells": 122,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 35,
+              "verified_numeric_cells": 59520,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250203_short15.xlsx",
-          "kind": "CoV-2 15 s-window export",
-          "bytes": 29487697,
-          "sha256": "47c705dcb56b9eeff925baaf77e8a731b29f9291c9d11355ec953dc2137b61af",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-short-window",
+          "tables": [
+            {
+              "file": "cov2-short-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1314,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 930,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1248,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 175,
+              "columns": 13,
+              "verified_numeric_cells": 172,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 23,
+              "verified_numeric_cells": 36480,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         }
       ]
     },
     {
-      "assay_date": "2025-02-04",
+      "run_id": "run-02",
       "training_plate_index": 2,
-      "asset": "spr-exports-2025-02-04.zip",
-      "bytes": 117508186,
-      "sha256": "cdc012a55a17806b46e6cbc638c8f0ff4216526cfc8e1d3b12ce237e6a258d31",
-      "workbooks": [
+      "archive": "spr-screen-run-02.zip",
+      "bytes": 880910,
+      "sha256": "1917d624714e507e18decb1e3924aeb97414f8c3862de3f9668834457b525605",
+      "workbook_exports": [
         {
-          "filename": "250204-KineticsCoV1 Lina.xlsx",
-          "kind": "CoV-1 kinetics",
-          "bytes": 26331519,
-          "sha256": "d264f717799b74dc040e8ba206c2281c0e723cb890fbb51f8ff1783567d2d00a",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov1-kinetics",
+          "tables": [
+            {
+              "file": "cov1-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1619,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 1235,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 17,
+              "columns": 13,
+              "verified_numeric_cells": 14,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "workbook XML; third-party reader rejected original stylesheet"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250204-KineticsCoV2 Lina.xlsx",
-          "kind": "CoV-2 kinetics",
-          "bytes": 24069455,
-          "sha256": "b2ed3c5ba4e6328fe34afde2e5e0745a5e4cb6feff1902de7f318b3c59014c69",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-kinetics",
+          "tables": [
+            {
+              "file": "cov2-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1384,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 390,
+              "columns": 16,
+              "verified_numeric_cells": 1600,
+              "cached_formula_cells": 1160
+            },
+            {
+              "file": "cov2-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 144,
+              "columns": 13,
+              "verified_numeric_cells": 141,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250204-Capture Lina.xlsx",
-          "kind": "Capture / immobilization",
-          "bytes": 1890722,
-          "sha256": "37c45bf1925090235bd9f02506b47c5f97f8fbb885ad18e015f76ec45ff87632",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Report Point Immobilization",
-            "Quant"
+          "type": "capture-immobilization",
+          "tables": [
+            {
+              "file": "capture-immobilization/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 1,
+              "columns": 16,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 4,
+              "columns": 4,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 1,
+              "columns": 9,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 2,
+              "columns": 2,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 2,
+              "columns": 8,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-immobilization.tsv",
+              "source_sheet": "Report Point Immobilization",
+              "rows": 387,
+              "columns": 8,
+              "verified_numeric_cells": 1920,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Immobilization",
-          "reported_sheet_rows_including_headers": 387,
-          "validation_source": "workbook XML; third-party reader rejected original stylesheet"
+          "embedded_images_excluded": 7,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250204_longfull.xlsx",
-          "kind": "CoV-2 long-window export",
-          "bytes": 35491233,
-          "sha256": "964d160933c8a63fcbca9582859bd1f0445db6617cb2ead595fc661ed09a7fd1",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-long-window",
+          "tables": [
+            {
+              "file": "cov2-long-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1499,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 1115,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1468,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 106,
+              "columns": 13,
+              "verified_numeric_cells": 103,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 35,
+              "verified_numeric_cells": 59520,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250204_short15.xlsx",
-          "kind": "CoV-2 15 s-window export",
-          "bytes": 29724613,
-          "sha256": "0623a035cec1d1cbdce6a7674c2e5cf22c29046e5478bb785f935c72e617c0ab",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-short-window",
+          "tables": [
+            {
+              "file": "cov2-short-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1499,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 1115,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1468,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 175,
+              "columns": 13,
+              "verified_numeric_cells": 172,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 17,
+              "verified_numeric_cells": 24960,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         }
       ]
     },
     {
-      "assay_date": "2025-02-05",
+      "run_id": "run-03",
       "training_plate_index": 3,
-      "asset": "spr-exports-2025-02-05.zip",
-      "bytes": 121050379,
-      "sha256": "1d62716a0df8a8716bdbfb611241b6879e5db5952c909268c55a2a7fe378e5b8",
-      "workbooks": [
+      "archive": "spr-screen-run-03.zip",
+      "bytes": 967493,
+      "sha256": "a53e5d28035a8ed760ebbcbaa17baaf76343f52f376930e3a9b6362c195b2411",
+      "workbook_exports": [
         {
-          "filename": "250205-KineticsCoV1 Lina.xlsx",
-          "kind": "CoV-1 kinetics",
-          "bytes": 30116592,
-          "sha256": "eac65d09fdc3ff3289e8ca432c700b99ce9849d050d4a2f66148d84e98e09074",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov1-kinetics",
+          "tables": [
+            {
+              "file": "cov1-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1164,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 780,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 39,
+              "columns": 13,
+              "verified_numeric_cells": 36,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov1-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250205-KineticsCoV2 Lina.xlsx",
-          "kind": "CoV-2 kinetics",
-          "bytes": 24370279,
-          "sha256": "b1cce487dd646f2c88ee058c49ae86c5affaba8cee1916ac62c8226ac080eb57",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-kinetics",
+          "tables": [
+            {
+              "file": "cov2-kinetics/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1339,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 955,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 161,
+              "columns": 13,
+              "verified_numeric_cells": 158,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1922,
+              "columns": 8,
+              "verified_numeric_cells": 7680,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-kinetics/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1922,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 783,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250205-Capture Lina.xlsx",
-          "kind": "Capture / immobilization",
-          "bytes": 1854140,
-          "sha256": "ebfd395e46f373a8515a5a8014a63ac59bbdecd9d7465bc2b9bf45bc584d321b",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Report Point Immobilization",
-            "Quant"
+          "type": "capture-immobilization",
+          "tables": [
+            {
+              "file": "capture-immobilization/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 1,
+              "columns": 16,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 4,
+              "columns": 4,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 1,
+              "columns": 10,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 1,
+              "columns": 9,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 2,
+              "columns": 2,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 2,
+              "columns": 8,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/report-point-immobilization.tsv",
+              "source_sheet": "Report Point Immobilization",
+              "rows": 387,
+              "columns": 8,
+              "verified_numeric_cells": 1920,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "capture-immobilization/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Immobilization",
-          "reported_sheet_rows_including_headers": 387,
-          "validation_source": "workbook XML; third-party reader rejected original stylesheet"
+          "embedded_images_excluded": 7,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250205_longfull.xlsx",
-          "kind": "CoV-2 long-window export",
-          "bytes": 34819781,
-          "sha256": "ebe919230ff883fb18d84e833b645a6979cfd2d90f44112b14df90fd0a3c91f3",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-long-window",
+          "tables": [
+            {
+              "file": "cov2-long-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1384,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 1000,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1360,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 143,
+              "columns": 13,
+              "verified_numeric_cells": 140,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 35,
+              "verified_numeric_cells": 59520,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-long-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         },
         {
-          "filename": "250205_short15.xlsx",
-          "kind": "CoV-2 15 s-window export",
-          "bytes": 29888943,
-          "sha256": "ea7e61cc02ecd0f7cca54fa1402a6347989592202eb1fb74fb12c98148806f23",
-          "sheet_names": [
-            "Kinetic Snapshot",
-            "Kinetic Array",
-            "Kinetic Tables",
-            "Steady State",
-            "Steady State Array",
-            "Kinetic Matching",
-            "Kinetic Matching Array",
-            "Iso-Affinity Chart",
-            "Affinity Chart",
-            "Scatter Plot",
-            "Statistics",
-            "Report Point Analyte",
-            "Quant"
+          "type": "cov2-short-window",
+          "tables": [
+            {
+              "file": "cov2-short-window/kinetic-snapshot.tsv",
+              "source_sheet": "Kinetic Snapshot",
+              "rows": 385,
+              "columns": 16,
+              "verified_numeric_cells": 1384,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-tables.tsv",
+              "source_sheet": "Kinetic Tables",
+              "rows": 389,
+              "columns": 13,
+              "verified_numeric_cells": 1000,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/steady-state.tsv",
+              "source_sheet": "Steady State",
+              "rows": 385,
+              "columns": 10,
+              "verified_numeric_cells": 1360,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/kinetic-matching.tsv",
+              "source_sheet": "Kinetic Matching",
+              "rows": 385,
+              "columns": 9,
+              "verified_numeric_cells": 1536,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/statistics.tsv",
+              "source_sheet": "Statistics",
+              "rows": 177,
+              "columns": 13,
+              "verified_numeric_cells": 174,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/report-point-analyte.tsv",
+              "source_sheet": "Report Point Analyte",
+              "rows": 1923,
+              "columns": 23,
+              "verified_numeric_cells": 36480,
+              "cached_formula_cells": 0
+            },
+            {
+              "file": "cov2-short-window/quant.tsv",
+              "source_sheet": "Quant",
+              "rows": 2,
+              "columns": 34,
+              "verified_numeric_cells": 0,
+              "cached_formula_cells": 0
+            }
           ],
-          "embedded_plot_images": true,
-          "main_report_sheet": "Report Point Analyte",
-          "reported_sheet_rows_including_headers": 1923,
-          "validation_source": "read-only workbook reader"
+          "embedded_images_excluded": 1172,
+          "text_and_metadata_handling_counts": {}
         }
       ]
     }

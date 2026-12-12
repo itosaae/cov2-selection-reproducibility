@@ -1,13 +1,15 @@
 # SPR measurement exports
 
-The three ZIP archives contain unchanged Excel workbooks for the 2025 high-throughput surface plasmon resonance (SPR) screen, grouped by assay date. These are available as release assets in this repository.
+These publication copies contain the tabular data available from 15 original high-throughput surface plasmon resonance (SPR) workbooks. The source plates are labeled Run 01–03; these run identifiers preserve the plate grouping without including calendar dates.
 
-| Screen plate | Assay date | Download |
-| --- | --- | --- |
-| 1 | 2025-02-03 | [February 3 exports](https://github.com/itosaae/cov2-selection-reproducibility/releases/download/spr-screen-exports-2025-v1/spr-exports-2025-02-03.zip) |
-| 2 | 2025-02-04 | [February 4 exports](https://github.com/itosaae/cov2-selection-reproducibility/releases/download/spr-screen-exports-2025-v1/spr-exports-2025-02-04.zip) |
-| 3 | 2025-02-05 | [February 5 exports](https://github.com/itosaae/cov2-selection-reproducibility/releases/download/spr-screen-exports-2025-v1/spr-exports-2025-02-05.zip) |
+| Screen run | Download |
+| --- | --- |
+| Run 01 | [SPR tables: Run 01](spr-screen-run-01.zip) |
+| Run 02 | [SPR tables: Run 02](spr-screen-run-02.zip) |
+| Run 03 | [SPR tables: Run 03](spr-screen-run-03.zip) |
 
-Each archive contains five Excel workbooks: CoV-1 kinetics, CoV-2 kinetics, capture/immobilization, and the long and 15 s CoV-2 analysis-window exports. The long/short files represent two analysis windows, not independent experiments. Inspect the `Kinetic Snapshot`, `Report Point Analyte`, and `Report Point Immobilization` sheets where present. These spreadsheets contain analysis tables, report points, and embedded plot images; they are **not** instrument-native acquisition files or a complete numerical time series. The later experimental validation of selected variants is not represented by these three plates.
+Each ZIP contains five groups of UTF-8 tab-separated tables: CoV-1 kinetics, CoV-2 kinetics, capture/immobilization, and long- and short-window CoV-2 analysis exports. The two windows are not independent experiments. Where available, refer to the `kinetic-snapshot.tsv`, `report-point-analyte.tsv`, and `report-point-immobilization.tsv` tables. Exported tables retain worksheet row and column order; blank cells are empty and numeric values retain the original stored precision. Spreadsheet formulas are not distributed; available saved results were exported as values.
 
-The [export manifest](spr_export_manifest.json) lists each original basename, assay date, workbook type, report sheet, file size and SHA-256 for both the archive and every workbook. The plate/date mapping follows the [processed dataset](../training-datasets/) source mapping. The archives do not alter the workbook contents. If a third-party reader cannot parse the stylesheet on an older export, consult the original workbook in Excel and see the manifest for the verification method used.
+Exact run dates, operator names, local file paths, and workbook metadata are excluded. Embedded images and chart objects are not included; report points are not a complete numerical time series. These files do not include instrument-native acquisitions or later experimental validation of the selected variants.
+
+The [manifest](spr_export_manifest.json) records archive checksums, source worksheet titles and table dimensions, and counts of the numeric cells checked against the originals. The [processed training datasets](../training-datasets/README.md) are separate from these measurement tables and do not contain a per-variant pointer to a raw workbook.
