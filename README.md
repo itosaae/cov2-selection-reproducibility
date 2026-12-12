@@ -1,32 +1,45 @@
-# Reproducing candidate selection for CoV-2 nucleocapsid binding
+# Antibody CDR-L1 binding and affinity: data and models
 
-This package reproduces the computational selection of three antibody CDR-L1 variants that were taken forward to experimental testing. It uses the frozen outputs of the 2025 classifier and affinity models. It does not report the results of that experimental testing.
+This research repository documents the 2025 sequence-based analysis of antibody binding to SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It provides processed training datasets, fitted models and settings, held-out evaluation records, and the reference library predictions. The candidate shortlist is one downstream result.
 
-## Quick start
+## What to open
 
-Use Python 3.10 or later. The ranking audit requires no third-party packages.
+| I want to… | Start here |
+| --- | --- |
+| See the classification training set | [505 variants with CoV-1 and CoV-2 binding labels](data/classification_training.json) |
+| See the affinity training set | [228 variants with measured CoV-2 K_D in µM](data/affinity_training.json) |
+| Inspect a model without downloading anything | [Model guide](MODEL_CARD.md) · [parameters, thresholds, logistic coefficients, and fitted summaries](data/model_catalog.json) |
+| Load the fitted models | [11 original fitted pipelines (ZIP)](data/fitted_models.zip) · [loading example and version requirements](MODEL_CARD.md#using-the-saved-models) |
+| Review model performance or replot it | [Evaluation metrics](data/evaluation_metrics.json) · [classification OOF predictions](data/classification_oof.json) · [affinity OOF predictions](data/affinity_oof.json) |
+| Query predictions for the whole library | [72,000-variant SQLite snapshot](data/selection.sqlite3) · [data dictionary and SQL examples](data/README.md) |
+| Trace the sources and check file integrity | [Publication manifest](data/publication_manifest.json) · [original ranking manifest](data/manifest.json) |
+
+## Reproduce and audit
+
+Python 3.11 with the pinned scientific packages reproduces the refits. The first two commands also work with Python 3.10+ and no third-party packages.
 
 ```sh
-python3 reproduce_selection.py
+python3 reproduce_selection.py --top 3
 python3 -m unittest discover -s tests -v
+python3 -m pip install -r requirements-classification.txt
+python3 verify_evaluation.py
+python3 refit_classification.py
+python3 refit_affinity.py data/affinity_training.json
 ```
 
-The audit checks the five paired classifier decisions for each of the 72,000 library entries, recomputes the complete 2,106-row ranking, and checks that its order matches the reference. Use `--top 211` to inspect the top 10% of the eligible pool.
+- The evaluation audit rebuilds the reported pooled classification ROC-AUC, average precision and MCC; affinity RMSE and Spearman correlation; and verifies the data and model checksums.
+- The refits check the ten classifiers' binary decisions and the affinity regressor's log-scale predictions against the 72,000-variant reference. They use the published final hyperparameters directly, without rerunning the original grid searches. They do not load the saved model ZIP.
 
-| Rank in the eligible pool | CDR-L1 variant | Selectivity votes | Predicted CoV-2 K_D (µM) |
+## Downstream candidate selection
+
+Each of five classifier families casts one vote when its CoV-2 classifier predicts binding and its CoV-1 classifier predicts non-binding. These are model-family votes, not cross-validation fold votes. The 2,106 variants with four or five votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The first three were taken forward for experimental testing. The measured prospective validation outcomes are not included.
+
+| Rank | Variant | Selectivity votes | Predicted CoV-2 K_D (µM) |
 | ---: | --- | ---: | ---: |
 | 1 | EYRAF | 4/5 | 1.66856 |
 | 2 | DLAIV | 4/5 | 1.66924 |
 | 3 | SLAIF | 5/5 | 1.70758 |
 
-## Selection rule
+## Scope and release status
 
-Each of five classifier families casts one selectivity vote only when that family calls the variant **CoV-2 binding and CoV-1 non-binding**. This is neither an independent vote across folds nor a subtraction of marginal vote counts. Retain variants with four or five votes. Rank those variants by ascending predicted log10(K_D in µM), with alphabetical variant order as the tie-breaker. The top three in this ranking were tested experimentally. The top-10% list uses a ceiling of 0.10 × 2,106 = 211 entries. It is not a 5/5-only list.
-
-## Scope of reproducibility
-
-- **Included:** five paired binary decisions and frozen CoV-2 affinity predictions for 72,000 antibody variants, the complete reference ranking, the 228 processed measured-K_D training records, and verification code.
-- **Affinity refit:** run `python3 -m pip install -r requirements-refit.txt`, then `python3 refit_affinity.py data/affinity_training.json`. The script refits the model from the measured training records and checks scores against all 72,000 stored predictions.
-- **Not included:** raw instrument data, original lab workbooks, classifier training data, serialized models, experimental validation data, or full antibody sequences. The frozen classifier outputs can be audited, but this package does not independently regenerate classification from raw data.
-
-See [the data dictionary](data/README.md) for the schema and provenance. This repository is intended to remain private until the study authors approve public release.
+Inputs are ordered five-residue antibody CDR-L1 segments. This repository contains processed labels and predictions, not raw instrument traces, lab workbooks, full-length sequences, model-training inputs for other sequence representations, or results from the prospective testing. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
