@@ -14,7 +14,7 @@ from xgboost import XGBClassifier
 
 from reproduce_selection import FAMILIES, connect
 
-DATA = Path(__file__).resolve().parent / "data"
+ROOT = Path(__file__).resolve().parent
 MODELS = {
     "additive_logistic": LogisticRegression,
     "pairwise_logistic": LogisticRegression,
@@ -42,9 +42,9 @@ def pipeline(entry):
     return Pipeline(steps + [("model", MODELS[family](**entry["estimator_params"]))])
 
 
-def audit(data):
-    labels = json.loads((data / "classification_training.json").read_text())
-    models = json.loads((data / "model_catalog.json").read_text())["classifiers"]
+def audit(root):
+    labels = json.loads((root / "training-datasets/classification_training.json").read_text(encoding="utf-8"))
+    models = json.loads((root / "fitted-models/model_catalog.json").read_text(encoding="utf-8"))["classifiers"]
     variants = [row["variant"] for row in labels]
     if len(variants) != 505 or len(set(variants)) != 505:
         raise ValueError("Expected 505 unique classification variants.")
@@ -54,7 +54,7 @@ def audit(data):
         raise ValueError("Expected all ten final classifier settings.")
 
     names = [TARGETS[m["target"]][1] + "_" + m["model"] for m in models]
-    with connect(data / "selection.sqlite3") as db:
+    with connect(root / "library-predictions-and-selection/selection.sqlite3") as db:
         rows = db.execute(f"SELECT variant, {', '.join(names)} FROM library_predictions ORDER BY variant").fetchall()
     x_train = sequence_matrix(variants)
     x_library = sequence_matrix([row[0] for row in rows])
@@ -76,5 +76,5 @@ def audit(data):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=DATA)
-    audit(parser.parse_args().data)
+    parser.add_argument("--repo-root", type=Path, default=ROOT)
+    audit(parser.parse_args().repo_root)

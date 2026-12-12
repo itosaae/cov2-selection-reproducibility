@@ -11,11 +11,27 @@ import numpy as np
 from scipy.stats import spearmanr
 from sklearn.metrics import average_precision_score, matthews_corrcoef, roc_auc_score, root_mean_squared_error
 
-DATA = Path(__file__).resolve().parent / "data"
+ROOT = Path(__file__).resolve().parent
+ARTIFACTS = {
+    "selection.sqlite3": "library-predictions-and-selection",
+    "manifest.json": "library-predictions-and-selection",
+    "publication_manifest.json": "library-predictions-and-selection",
+    "affinity_training.json": "training-datasets",
+    "classification_training.json": "training-datasets",
+    "fitted_models.zip": "fitted-models",
+    "model_catalog.json": "fitted-models",
+    "affinity_oof.json": "held-out-model-evaluation",
+    "classification_oof.json": "held-out-model-evaluation",
+    "evaluation_metrics.json": "held-out-model-evaluation",
+}
+
+
+def artifact_path(name):
+    return ROOT / ARTIFACTS[name] / name
 
 
 def load(name):
-    return json.loads((DATA / name).read_text(encoding="utf-8"))
+    return json.loads(artifact_path(name).read_text(encoding="utf-8"))
 
 
 def check(condition, message):
@@ -30,9 +46,9 @@ def main():
                "affinity_training.json": original["affinity_training"]["sha256"],
                **manifest["artifacts_sha256"]}
     for name, digest in digests.items():
-        check(hashlib.sha256((DATA / name).read_bytes()).hexdigest() == digest, f"{name}: checksum mismatch")
+        check(hashlib.sha256(artifact_path(name).read_bytes()).hexdigest() == digest, f"{name}: checksum mismatch")
     catalog = load("model_catalog.json")
-    with ZipFile(DATA / "fitted_models.zip") as archive:
+    with ZipFile(artifact_path("fitted_models.zip")) as archive:
         entries = catalog["classifiers"] + [catalog["affinity_regressor"]]
         check(len(entries) == 11 and len(archive.namelist()) == 11, "Expected eleven saved models")
         for entry in entries:
