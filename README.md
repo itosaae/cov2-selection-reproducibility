@@ -42,3 +42,8 @@ Each of five classifier families casts one vote when its CoV-2 classifier predic
 ## Scope and release status
 
 Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
+
+
+## Comparison of sequence encodings
+
+The [held-out encoding comparison](held-out-model-evaluation/encoding-comparison.md) provides Methods, predictions, metrics, and figures for one-hot, BLOSUM62, IgT5, and ESM-2 (8M). It includes classification for 505 variants and affinity regression for 219 variants. The fitted one-hot models above are the models used for prospective candidate selection.
