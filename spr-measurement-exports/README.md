@@ -15,3 +15,7 @@ The TSV copies exclude exact run dates, operator names, local file paths, and wo
 For the TSV copies, embedded images and chart objects are not included; report points are not a complete numerical time series. These files do not include instrument-native acquisitions or later experimental validation of the selected variants.
 
 The [manifest](spr_export_manifest.json) records archive checksums, source worksheet titles and table dimensions, and counts of the numeric cells checked against the originals. The [processed training datasets](../training-datasets/README.md) are separate from these measurement tables and do not contain a per-variant pointer to a raw workbook.
+
+## Excel measurement workbooks
+
+Anonymized copies of the 15 source Excel exports are also available in this directory. The worksheet tables and stored measurement values are preserved. Operator names and author metadata were removed, and embedded images and charts were omitted because they can contain identifying labels. File names use run IDs. The manifest lists each workbook and its SHA-256 digest.

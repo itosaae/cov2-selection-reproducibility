@@ -215,7 +215,34 @@
         "cov2-long-window/quant.tsv": "headers only",
         "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
         "cov2-short-window/quant.tsv": "headers only"
-      }
+      },
+      "anonymized_excel": [
+        {
+          "file": "spr-run-01-cov1-kinetics.xlsx",
+          "bytes": 156462,
+          "sha256": "7834abf1945dfa31e57071afd3014439189af5ca57f700a97dfa308b6bb0f4f2"
+        },
+        {
+          "file": "spr-run-01-cov2-kinetics.xlsx",
+          "bytes": 160959,
+          "sha256": "e43f619ee5ec7509efaab68899db07cb68d5aee43d478882c89c103d4512a387"
+        },
+        {
+          "file": "spr-run-01-capture-immobilization.xlsx",
+          "bytes": 53972,
+          "sha256": "591442f97cd3b086d0cbb0192dc6ca5498fd8f4b8dd43db0a0e969d538eab0e5"
+        },
+        {
+          "file": "spr-run-01-cov2-long-window.xlsx",
+          "bytes": 913224,
+          "sha256": "fc2f1d858619e8e96396438482c1055587f4e44ca92c2f61f8c4be07ae94996a"
+        },
+        {
+          "file": "spr-run-01-cov2-short-window.xlsx",
+          "bytes": 598431,
+          "sha256": "eb72ee54487d5b443839e309aa96d2d09e16bc26c3f3a444d22b828808b8877a"
+        }
+      ]
     },
     {
       "run_id": "run-02",
@@ -430,7 +457,34 @@
         "cov2-long-window/quant.tsv": "headers only",
         "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
         "cov2-short-window/quant.tsv": "headers only"
-      }
+      },
+      "anonymized_excel": [
+        {
+          "file": "spr-run-02-cov1-kinetics.xlsx",
+          "bytes": 156399,
+          "sha256": "91fa937a69959555985680571f6e1b752fe72e496135a2ffa5387c60298e93f6"
+        },
+        {
+          "file": "spr-run-02-cov2-kinetics.xlsx",
+          "bytes": 186442,
+          "sha256": "67ddd3725fe652d8fd7a2928545e3ac4563fa2c4fb6934bb498d6ccb77a9d1b4"
+        },
+        {
+          "file": "spr-run-02-capture-immobilization.xlsx",
+          "bytes": 37902,
+          "sha256": "df689e687465d955f5886c28e1dfe38544e178e522c0618a104db9dac6f5b948"
+        },
+        {
+          "file": "spr-run-02-cov2-long-window.xlsx",
+          "bytes": 919977,
+          "sha256": "edc8d8b2592789a53a77c148d9722ff90cd468651cec13f48f01b95fc2db934f"
+        },
+        {
+          "file": "spr-run-02-cov2-short-window.xlsx",
+          "bytes": 449128,
+          "sha256": "e54c42604c77be6d1acd14b7c139a7cf1169d36379ca0f384c8265af841ebc25"
+        }
+      ]
     },
     {
       "run_id": "run-03",
@@ -645,7 +699,34 @@
         "cov2-long-window/quant.tsv": "headers only",
         "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
         "cov2-short-window/quant.tsv": "headers only"
-      }
+      },
+      "anonymized_excel": [
+        {
+          "file": "spr-run-03-cov1-kinetics.xlsx",
+          "bytes": 149960,
+          "sha256": "a604e30fc1da217f25f661bf2e63fba511aa57a0bf30828f9c3a83f8a09fb110"
+        },
+        {
+          "file": "spr-run-03-cov2-kinetics.xlsx",
+          "bytes": 163280,
+          "sha256": "290d11ca98d246c623288f88c266ce490b6433d683bf8201ad8ba86cee3acabb"
+        },
+        {
+          "file": "spr-run-03-capture-immobilization.xlsx",
+          "bytes": 37477,
+          "sha256": "1b4d3f5c89537cf9b4843341188607b371665781a5003af5223a2c6ee4c7f0f0"
+        },
+        {
+          "file": "spr-run-03-cov2-long-window.xlsx",
+          "bytes": 917455,
+          "sha256": "355b4b9402b7e550705a2d58440cbfc144a110bb4c73211bc5fb9d6ddb72c274"
+        },
+        {
+          "file": "spr-run-03-cov2-short-window.xlsx",
+          "bytes": 601497,
+          "sha256": "209ae3bfed54ee67bf705de52fd7836e3a7f0386ec5b62cbd54084ffcb8220dd"
+        }
+      ]
     }
   ]
 }
