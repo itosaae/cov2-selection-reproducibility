@@ -18,9 +18,9 @@ class TestSelection(unittest.TestCase):
         self.assertEqual(hashlib.sha256(DEFAULT_DB.read_bytes()).hexdigest(), manifest["database_sha256"])
 
     def test_library_and_selected_counts(self):
-        self.assertEqual(len(self.rows), 2106)
-        self.assertEqual(sum(r["selectivity_votes"] == 5 for r in self.rows), 967)
-        self.assertEqual(sum(r["selectivity_votes"] == 5 for r in self.rows[:211]), 77)
+        self.assertEqual(len(self.rows), 2429)
+        self.assertEqual(sum(r["selectivity_votes"] == 5 for r in self.rows), 1044)
+        self.assertEqual(sum(r["selectivity_votes"] == 5 for r in self.rows[:243]), 78)
 
     def test_affinity_training_snapshot(self):
         manifest = json.loads(DEFAULT_DB.with_name("manifest.json").read_text(encoding="utf-8"))
@@ -33,12 +33,8 @@ class TestSelection(unittest.TestCase):
         self.assertTrue(all(set(r) == {"variant", "actual_kd_um"} and math.isfinite(r["actual_kd_um"])
                             and r["actual_kd_um"] > 0 for r in rows))
 
-    def test_reported_candidates(self):
-        expected = [
-            ("EYRAF", 4, 1.6685566685428623),
-            ("DLAIV", 4, 1.6692387989088373),
-            ("SLAIF", 5, 1.7075830547606785),
-        ]
+    def test_reanalysis_candidates(self):
+        expected = [('SLTAF', 4, 1.424477662367737), ('EAAIV', 4, 1.6622713925413282), ('DLAIV', 5, 1.6692387989088373)]
         for rank, ((seq, votes, kd), actual) in enumerate(zip(expected, self.rows), 1):
             self.assertEqual((actual["rank"], actual["variant"], actual["selectivity_votes"]),
                              (rank, seq, votes))

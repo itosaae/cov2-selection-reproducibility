@@ -4,7 +4,7 @@
 
 All eleven final pipelines use the same five ordered antibody CDR-L1 residues. Each position is encoded as a separate 20-column one-hot block in the order `ACDEFGHIKLMNPQRSTVWY`, giving 100 features before any pairwise expansion. No embedding or full-length antibody sequence is used in these pipelines.
 
-- **Classification:** two binary targets (CoV-1 and CoV-2), each on the same 505 variants from the cohort with variant-level immobilization greater than 350 RU. There are 249 CoV-1 positives and 241 CoV-2 positives. A CoV-2 positive can reflect either a usable measured K_D or response evidence retained only for classification. See the [label dictionary](training-datasets/README.md).
+- **Classification:** two binary targets (CoV-1 and CoV-2), each on the same 505 variants from the cohort with variant-level immobilization greater than 350 RU. There are 248 CoV-1 positives and 241 CoV-2 positives. A CoV-2 positive can reflect either a usable measured K_D or response evidence retained only for classification. See the [label dictionary](training-datasets/README.md).
 - **Affinity regression:** 228 variants with positive measured CoV-2 K_D values. The target is log10(K_D in µM). This model was trained on measurable affinity only; it is not a binding classifier and should not be treated as validated on nonbinders.
 
 ## What is inside
@@ -12,9 +12,9 @@ All eleven final pipelines use the same five ordered antibody CDR-L1 residues. E
 | Family | Structure | What to inspect |
 | --- | --- | --- |
 | Additive logistic | L2-regularized logistic regression on one-hot columns | Intercept and nonzero logit coefficients |
-| Pairwise logistic | One-hot main effects plus degree-two interaction features; L1-regularized final logistic fit | Fitted main- and pair-term coefficients |
+| Pairwise logistic | One-hot main effects plus degree-two interaction features; regularized logistic fit | Fitted main- and pair-term coefficients |
 | Extra Trees | Ensemble of 250 randomized classification trees | Trees in the fitted bundle; impurity-based importance summary |
-| XGBoost | Ensemble of 250 boosted trees; binary-logistic objective | Booster in the fitted bundle; fitted feature-importance summary |
+| XGBoost | Ensemble of boosted trees; binary-logistic objective | Booster in the fitted bundle; fitted feature-importance summary |
 | RBF-SVM | Radial-basis classifier with probability estimates enabled | Support vectors in fitted bundle; effective gamma in catalog |
 | RBF-SVR | Radial-basis regression, C = 10, gamma = 0.01, epsilon = 0.1 | Trained support vectors in fitted bundle; exact settings in catalog |
 
