@@ -41,6 +41,7 @@ def check(condition, message):
 
 def main():
     manifest = load("publication_manifest.json")
+    ARTIFACTS.update({name: str(Path(path).parent) for name, path in manifest.get("artifact_paths", {}).items()})
     original = load("manifest.json")
     digests = {"selection.sqlite3": original["database_sha256"],
                "affinity_training.json": original["affinity_training"]["sha256"],

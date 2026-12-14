@@ -17,6 +17,7 @@ def connect(path):
 
 
 def reproduce(path=DEFAULT_DB):
+    manifest = json.loads(Path(path).with_name("manifest.json").read_text())
     with connect(path) as db:
         count, distinct, same_votes = db.execute(f"""
             SELECT COUNT(*), COUNT(DISTINCT variant),
@@ -35,12 +36,12 @@ def reproduce(path=DEFAULT_DB):
             SELECT rank, variant FROM reference_ranking ORDER BY rank
         """).fetchall()
     observed = [(i, row[0]) for i, row in enumerate(ranked, 1)]
-    if len(observed) != 2106 or observed != expected:
+    if len(observed) != manifest["at_least_4_votes"] or observed != expected:
         raise ValueError("The reconstructed ranking does not match the complete reference.")
-    if sum(v == 5 for _, v, _ in ranked) != 967:
+    if sum(v == 5 for _, v, _ in ranked) != manifest["5_votes"]:
         raise ValueError("Unexpected number of unanimous candidates.")
     top = ranked[:math.ceil(.10 * len(ranked))]
-    if len(top) != 211 or sum(v == 5 for _, v, _ in top) != 77:
+    if len(top) != manifest["top_tenth_count"] or sum(v == 5 for _, v, _ in top) != manifest["5_votes_in_top_tenth"]:
         raise ValueError("The top-10% summary does not match the reference.")
     return [{
         "rank": i, "variant": variant, "selectivity_votes": votes,
