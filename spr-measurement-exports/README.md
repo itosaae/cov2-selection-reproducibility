@@ -10,6 +10,8 @@ These publication copies contain the tabular data available from 15 original hig
 
 Each ZIP contains five groups of UTF-8 tab-separated tables: CoV-1 kinetics, CoV-2 kinetics, capture/immobilization, and long- and short-window CoV-2 analysis exports. The two windows are not independent experiments. Where available, refer to the `kinetic-snapshot.tsv`, `report-point-analyte.tsv`, and `report-point-immobilization.tsv` tables. Exported tables retain worksheet row and column order; blank cells are empty and numeric values retain the original stored precision. Spreadsheet formulas are not distributed; available saved results were exported as values.
 
-Exact run dates, operator names, local file paths, and workbook metadata are excluded. Embedded images and chart objects are not included; report points are not a complete numerical time series. These files do not include instrument-native acquisitions or later experimental validation of the selected variants.
+The TSV copies exclude exact run dates, operator names, local file paths, and workbook metadata. Header-only worksheets and kinetic-matching tables containing only placeholder fit values are omitted from the TSV archives.
+
+For the TSV copies, embedded images and chart objects are not included; report points are not a complete numerical time series. These files do not include instrument-native acquisitions or later experimental validation of the selected variants.
 
 The [manifest](spr_export_manifest.json) records archive checksums, source worksheet titles and table dimensions, and counts of the numeric cells checked against the originals. The [processed training datasets](../training-datasets/README.md) are separate from these measurement tables and do not contain a per-variant pointer to a raw workbook.

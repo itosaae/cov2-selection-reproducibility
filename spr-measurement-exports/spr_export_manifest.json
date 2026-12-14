@@ -6,8 +6,8 @@
       "run_id": "run-01",
       "training_plate_index": 1,
       "archive": "spr-screen-run-01.zip",
-      "bytes": 968448,
-      "sha256": "8395e9e735ac54953ad2efd98dd56eff83eec59098fb38512cec0dc60fbe71c5",
+      "bytes": 954364,
+      "sha256": "de876947486cb5ac2f0787f33b47cafdc692e9f46c2c11dbbc136e9d7ad6bb23",
       "workbook_exports": [
         {
           "type": "cov1-kinetics",
@@ -29,22 +29,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov1-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov1-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 85,
@@ -58,14 +42,6 @@
               "rows": 1922,
               "columns": 8,
               "verified_numeric_cells": 7680,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -92,22 +68,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 145,
@@ -122,14 +82,6 @@
               "columns": 8,
               "verified_numeric_cells": 7680,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 783,
@@ -139,67 +91,11 @@
           "type": "capture-immobilization",
           "tables": [
             {
-              "file": "capture-immobilization/kinetic-snapshot.tsv",
-              "source_sheet": "Kinetic Snapshot",
-              "rows": 1,
-              "columns": 16,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-tables.tsv",
-              "source_sheet": "Kinetic Tables",
-              "rows": 4,
-              "columns": 4,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 1,
-              "columns": 9,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/statistics.tsv",
-              "source_sheet": "Statistics",
-              "rows": 2,
-              "columns": 2,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/report-point-analyte.tsv",
-              "source_sheet": "Report Point Analyte",
-              "rows": 2,
-              "columns": 8,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "capture-immobilization/report-point-immobilization.tsv",
               "source_sheet": "Report Point Immobilization",
               "rows": 1155,
               "columns": 9,
               "verified_numeric_cells": 3072,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -234,14 +130,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-long-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-long-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 125,
@@ -255,14 +143,6 @@
               "rows": 1923,
               "columns": 35,
               "verified_numeric_cells": 59520,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-long-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -297,14 +177,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-short-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-short-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 175,
@@ -319,27 +191,38 @@
               "columns": 23,
               "verified_numeric_cells": 36480,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-short-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 1172,
           "text_and_metadata_handling_counts": {}
         }
-      ]
+      ],
+      "archive_omissions": {
+        "cov1-kinetics/steady-state.tsv": "headers only",
+        "cov1-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov1-kinetics/quant.tsv": "headers only",
+        "cov2-kinetics/steady-state.tsv": "headers only",
+        "cov2-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-kinetics/quant.tsv": "headers only",
+        "capture-immobilization/kinetic-snapshot.tsv": "headers only",
+        "capture-immobilization/kinetic-tables.tsv": "headers only",
+        "capture-immobilization/steady-state.tsv": "headers only",
+        "capture-immobilization/kinetic-matching.tsv": "headers only",
+        "capture-immobilization/statistics.tsv": "headers only",
+        "capture-immobilization/report-point-analyte.tsv": "headers only",
+        "capture-immobilization/quant.tsv": "headers only",
+        "cov2-long-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-long-window/quant.tsv": "headers only",
+        "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-short-window/quant.tsv": "headers only"
+      }
     },
     {
       "run_id": "run-02",
       "training_plate_index": 2,
       "archive": "spr-screen-run-02.zip",
-      "bytes": 880910,
-      "sha256": "1917d624714e507e18decb1e3924aeb97414f8c3862de3f9668834457b525605",
+      "bytes": 866849,
+      "sha256": "5f5c97f768d49b4f257be7637101a7a3a56b4a092d0dbcd40eb14d1a503ccd15",
       "workbook_exports": [
         {
           "type": "cov1-kinetics",
@@ -361,22 +244,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov1-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov1-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 17,
@@ -390,14 +257,6 @@
               "rows": 1922,
               "columns": 8,
               "verified_numeric_cells": 7680,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -424,22 +283,6 @@
               "cached_formula_cells": 1160
             },
             {
-              "file": "cov2-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 144,
@@ -454,14 +297,6 @@
               "columns": 8,
               "verified_numeric_cells": 7680,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 783,
@@ -471,67 +306,11 @@
           "type": "capture-immobilization",
           "tables": [
             {
-              "file": "capture-immobilization/kinetic-snapshot.tsv",
-              "source_sheet": "Kinetic Snapshot",
-              "rows": 1,
-              "columns": 16,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-tables.tsv",
-              "source_sheet": "Kinetic Tables",
-              "rows": 4,
-              "columns": 4,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 1,
-              "columns": 9,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/statistics.tsv",
-              "source_sheet": "Statistics",
-              "rows": 2,
-              "columns": 2,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/report-point-analyte.tsv",
-              "source_sheet": "Report Point Analyte",
-              "rows": 2,
-              "columns": 8,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "capture-immobilization/report-point-immobilization.tsv",
               "source_sheet": "Report Point Immobilization",
               "rows": 387,
               "columns": 8,
               "verified_numeric_cells": 1920,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -566,14 +345,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-long-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-long-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 106,
@@ -587,14 +358,6 @@
               "rows": 1923,
               "columns": 35,
               "verified_numeric_cells": 59520,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-long-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -629,14 +392,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-short-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-short-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 175,
@@ -651,27 +406,38 @@
               "columns": 17,
               "verified_numeric_cells": 24960,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-short-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 1172,
           "text_and_metadata_handling_counts": {}
         }
-      ]
+      ],
+      "archive_omissions": {
+        "cov1-kinetics/steady-state.tsv": "headers only",
+        "cov1-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov1-kinetics/quant.tsv": "headers only",
+        "cov2-kinetics/steady-state.tsv": "headers only",
+        "cov2-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-kinetics/quant.tsv": "headers only",
+        "capture-immobilization/kinetic-snapshot.tsv": "headers only",
+        "capture-immobilization/kinetic-tables.tsv": "headers only",
+        "capture-immobilization/steady-state.tsv": "headers only",
+        "capture-immobilization/kinetic-matching.tsv": "headers only",
+        "capture-immobilization/statistics.tsv": "headers only",
+        "capture-immobilization/report-point-analyte.tsv": "headers only",
+        "capture-immobilization/quant.tsv": "headers only",
+        "cov2-long-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-long-window/quant.tsv": "headers only",
+        "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-short-window/quant.tsv": "headers only"
+      }
     },
     {
       "run_id": "run-03",
       "training_plate_index": 3,
       "archive": "spr-screen-run-03.zip",
-      "bytes": 967493,
-      "sha256": "a53e5d28035a8ed760ebbcbaa17baaf76343f52f376930e3a9b6362c195b2411",
+      "bytes": 953409,
+      "sha256": "279fe09e901f1ad95d90575a572a8db53dc86e87c2445b7210e602e4d8645ad2",
       "workbook_exports": [
         {
           "type": "cov1-kinetics",
@@ -693,22 +459,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov1-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov1-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 39,
@@ -722,14 +472,6 @@
               "rows": 1922,
               "columns": 8,
               "verified_numeric_cells": 7680,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov1-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -756,22 +498,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-kinetics/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-kinetics/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 161,
@@ -786,14 +512,6 @@
               "columns": 8,
               "verified_numeric_cells": 7680,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-kinetics/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 783,
@@ -803,67 +521,11 @@
           "type": "capture-immobilization",
           "tables": [
             {
-              "file": "capture-immobilization/kinetic-snapshot.tsv",
-              "source_sheet": "Kinetic Snapshot",
-              "rows": 1,
-              "columns": 16,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-tables.tsv",
-              "source_sheet": "Kinetic Tables",
-              "rows": 4,
-              "columns": 4,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/steady-state.tsv",
-              "source_sheet": "Steady State",
-              "rows": 1,
-              "columns": 10,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 1,
-              "columns": 9,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/statistics.tsv",
-              "source_sheet": "Statistics",
-              "rows": 2,
-              "columns": 2,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/report-point-analyte.tsv",
-              "source_sheet": "Report Point Analyte",
-              "rows": 2,
-              "columns": 8,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "capture-immobilization/report-point-immobilization.tsv",
               "source_sheet": "Report Point Immobilization",
               "rows": 387,
               "columns": 8,
               "verified_numeric_cells": 1920,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "capture-immobilization/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -898,14 +560,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-long-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-long-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 143,
@@ -919,14 +573,6 @@
               "rows": 1923,
               "columns": 35,
               "verified_numeric_cells": 59520,
-              "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-long-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
               "cached_formula_cells": 0
             }
           ],
@@ -961,14 +607,6 @@
               "cached_formula_cells": 0
             },
             {
-              "file": "cov2-short-window/kinetic-matching.tsv",
-              "source_sheet": "Kinetic Matching",
-              "rows": 385,
-              "columns": 9,
-              "verified_numeric_cells": 1536,
-              "cached_formula_cells": 0
-            },
-            {
               "file": "cov2-short-window/statistics.tsv",
               "source_sheet": "Statistics",
               "rows": 177,
@@ -983,20 +621,31 @@
               "columns": 23,
               "verified_numeric_cells": 36480,
               "cached_formula_cells": 0
-            },
-            {
-              "file": "cov2-short-window/quant.tsv",
-              "source_sheet": "Quant",
-              "rows": 2,
-              "columns": 34,
-              "verified_numeric_cells": 0,
-              "cached_formula_cells": 0
             }
           ],
           "embedded_images_excluded": 1172,
           "text_and_metadata_handling_counts": {}
         }
-      ]
+      ],
+      "archive_omissions": {
+        "cov1-kinetics/steady-state.tsv": "headers only",
+        "cov1-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov1-kinetics/quant.tsv": "headers only",
+        "cov2-kinetics/steady-state.tsv": "headers only",
+        "cov2-kinetics/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-kinetics/quant.tsv": "headers only",
+        "capture-immobilization/kinetic-snapshot.tsv": "headers only",
+        "capture-immobilization/kinetic-tables.tsv": "headers only",
+        "capture-immobilization/steady-state.tsv": "headers only",
+        "capture-immobilization/kinetic-matching.tsv": "headers only",
+        "capture-immobilization/statistics.tsv": "headers only",
+        "capture-immobilization/report-point-analyte.tsv": "headers only",
+        "capture-immobilization/quant.tsv": "headers only",
+        "cov2-long-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-long-window/quant.tsv": "headers only",
+        "cov2-short-window/kinetic-matching.tsv": "constant placeholder fit values",
+        "cov2-short-window/quant.tsv": "headers only"
+      }
     }
   ]
 }
