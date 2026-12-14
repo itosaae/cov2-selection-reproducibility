@@ -217,7 +217,7 @@
   {"variant": "KSRIV", "cov1_binding": 0, "cov2_binding": 0, "cov2_label_basis": "no_positive_evidence"},
   {"variant": "KSTFF", "cov1_binding": 0, "cov2_binding": 1, "cov2_label_basis": "measured_kd"},
   {"variant": "KTGFL", "cov1_binding": 1, "cov2_binding": 1, "cov2_label_basis": "measured_kd"},
-  {"variant": "KTGVD", "cov1_binding": 1, "cov2_binding": 0, "cov2_label_basis": "no_positive_evidence"},
+  {"variant": "KTGVD", "cov1_binding": 0, "cov2_binding": 0, "cov2_label_basis": "no_positive_evidence"},
   {"variant": "KYGVA", "cov1_binding": 0, "cov2_binding": 1, "cov2_label_basis": "measured_kd"},
   {"variant": "KYGVT", "cov1_binding": 1, "cov2_binding": 1, "cov2_label_basis": "measured_kd"},
   {"variant": "KYLSS", "cov1_binding": 0, "cov2_binding": 1, "cov2_label_basis": "measured_kd"},
