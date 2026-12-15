@@ -49,9 +49,7 @@ The final models scored 72,000 variants using the final training labels. Each of
 
 DLAFV is prioritized for follow-up SPR testing.
 
-## Prospective candidate selection
-
-The [prospective selection snapshot](https://github.com/itosaae/cov2-selection-reproducibility/tree/c600d59) records the ranking used to select EYRAF, DLAIV, and SLAIF for experimental testing. The [selection comparison](library-predictions-and-selection/selection_comparison.json) links those candidates to the final computational ranking.
+The table summarizes the final computational analysis. The earlier prospective SPR experiment used a separate candidate shortlist.
 
 ## Scope and release status
 
