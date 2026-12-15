@@ -1,86 +1,6 @@
 {
   "schema_version": 1,
-  "role": "post-hoc label-correction reanalysis",
-  "base_release": "2026-12-12 local paper-repository-layout",
-  "base_artifacts_sha256": {
-    "training-datasets/classification_training.json": "2c090d45c0f103213308b77bb5bc00474de380b3d7ae8f95501d6877d8abd480",
-    "training-datasets/affinity_training.json": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
-    "held-out-model-evaluation/evaluation_metrics.json": "3694b5b3b391dca560494794ef6cc8bcb77dffdd4438f8d18fb50bc467d7e137",
-    "held-out-model-evaluation/classification_oof.json": "4dbd0b5967b311cc24b1ce43b3626a916a030210996f905929d73f77978d29ff",
-    "held-out-model-evaluation/affinity_oof.json": "8a67e2df8d3b1644500a43af4d224ebcd2c9380c20ac000ce3f25eec4a972ecc",
-    "fitted-models/model_catalog.json": "b091c474cac10bae3d973b17bda196b2501db209c8a98a7daa6c2dbf3d528884",
-    "fitted-models/fitted_models.zip": "f68a4009d59f8e02010939f2bd2afd6a4093ffc27bc4ce0bf1493e60fab59f48",
-    "library-predictions-and-selection/selection.sqlite3": "22905e5694bb6fbbb1a44ae75e093a6ad2426ac8ecf5eace3729c7f82d300966"
-  },
-  "label_deltas": [
-    {
-      "assay": "CoV-1",
-      "variant": "DALLD",
-      "old": 1,
-      "new": 0
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "FDYAD",
-      "old": 1,
-      "new": 0
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "FIGAT",
-      "old": 0,
-      "new": 1
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "KAWIE",
-      "old": 0,
-      "new": 1
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "KTGVD",
-      "old": 1,
-      "new": 0
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "KYGVA",
-      "old": 0,
-      "new": 1
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "RRAFL",
-      "old": 1,
-      "new": 0
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "RRNIG",
-      "old": 0,
-      "new": 1
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "RRYAV",
-      "old": 0,
-      "new": 1
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "TIDST",
-      "old": 1,
-      "new": 0
-    },
-    {
-      "assay": "CoV-1",
-      "variant": "YGWVA",
-      "old": 1,
-      "new": 0
-    }
-  ],
-  "reanalysis_archive_sha256": "109d21823d5f9c2a64b556fc73c33dc2a92f3ca1f1506f3989aa1713d169de1d",
+  "role": "manuscript analysis",
   "artifacts_sha256": {
     "classification_training.json": "ece24b4fff8384f58be30be36a0e22c8759287cdfc6a60653f781972f7c7f2f7",
     "affinity_training.json": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
@@ -90,9 +10,6 @@
     "model_catalog.json": "bac1a82019bef24e3856d7e1de70cf281354903fd68072041be5932a8f7a6dcd",
     "fitted_models.zip": "81ddbe19aeb3a5ae1226be141152620beece95a40a8bb905078c4537bfd8580c",
     "selection.sqlite3": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3",
-    "conference_summary.csv": "879f4b3c45390b730e16ee39a1c7659ff360815a4379fde1c4fc34bdd2e5e2d7",
-    "conference_fold_metrics.csv": "9e1acc67c691b6af7e5541253bd2f4eac77915dbfe38b258ab7c9413f50c3797",
-    "conference_oof_predictions.csv": "fb189f8157ef5ab5114f743c9c74612dae6b423ab9c80f0d4e1ca30411f95cf2",
     "selection_comparison.json": "85983933f60b877e1ca38dbfa7aafc3ede2c32cda5ea96855da13382fd24d04d"
   },
   "artifact_paths": {
@@ -104,9 +21,6 @@
     "model_catalog.json": "fitted-models/model_catalog.json",
     "fitted_models.zip": "fitted-models/fitted_models.zip",
     "selection.sqlite3": "library-predictions-and-selection/selection.sqlite3",
-    "conference_summary.csv": "held-out-model-evaluation/conference_summary.csv",
-    "conference_fold_metrics.csv": "held-out-model-evaluation/conference_fold_metrics.csv",
-    "conference_oof_predictions.csv": "held-out-model-evaluation/conference_oof_predictions.csv",
     "selection_comparison.json": "library-predictions-and-selection/selection_comparison.json"
   }
 }
