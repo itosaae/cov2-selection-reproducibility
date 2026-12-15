@@ -1,6 +1,6 @@
 # Antibody CDR-L1 binding and affinity: data and models
 
-Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seed 20260821 for one five-fold split per cohort. Inner folds were ungrouped. Grouped outer folds were chosen to keep single-substitution neighbours together. The ranking was fixed before the planned prospective validation.
+Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seed 20260821 for one five-fold split per cohort. Inner folds were ungrouped. Grouped outer folds were chosen to keep single-substitution neighbours together.
 
 This repository accompanies the study of antibody selectivity between SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It connects SPR screening exports, the datasets used for training, held-out model evaluation, and the final computational candidate ranking.
 
@@ -19,7 +19,7 @@ This repository accompanies the study of antibody selectivity between SARS-CoV-1
 
 - **Measured data:** the affinity training file reports experimental CoV-2 K_D in µM. A binding label is a binary classification target.
 - **Held-out predictions:** each prediction is made for a variant excluded from that fit. These predictions are used to calculate the performance metrics.
-- **Library predictions:** the final fitted models score the enumerated sequences. Their affinity estimates and votes are computational outputs. The full three-candidate validation is pending.
+- **Library predictions:** the final fitted models score the enumerated sequences. Their affinity estimates and votes are computational outputs.
 
 ## Reproduce and audit
 
@@ -58,13 +58,9 @@ The final models scored 72,000 variants using the final training labels. Each of
 | 10 | DLAFE | 4/5 | 2.23557 |
 | … | … | … | … |
 
-## Prospective validation plan
+## Data scope
 
-The top three candidates in the primary ranking (DLAIV, SLAIF and ELAIV) were selected for prospective testing alongside the parental Fab. The ranking and selection rule were fixed before this experiment. The three-candidate validation is incomplete. Earlier measurements must be distinguished from results obtained after selection. The existing SPR exports cover library screening only.
-
-## Scope and release status
-
-Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
+Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation.
 
 ## Manuscript checks
 - [Figure 4](held-out-model-evaluation/Fig4.pdf) displays pooled predictions from one grouped five-fold split. Additive logistic ROC-AUC is 0.804 and 0.767. Unscaled one-hot RBF-SVR gives RMSE 0.474 and Spearman ρ 0.622 (228 variants).
