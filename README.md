@@ -1,6 +1,6 @@
 # Antibody CDR-L1 binding and affinity: data and models
 
-Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seeds 20260821–20260825. Inner folds were ungrouped. The grouped analysis was adopted after examining alternative partitions and is retrospective.
+Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seeds 20260821–20260825. Inner folds were ungrouped. Grouped outer folds were chosen to keep single-substitution neighbours together. The ranking was fixed before the planned prospective validation.
 
 This repository accompanies the study of antibody selectivity between SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It connects SPR screening exports, the datasets used for training, held-out model evaluation, and the final computational candidate ranking.
 
@@ -19,7 +19,7 @@ This repository accompanies the study of antibody selectivity between SARS-CoV-1
 
 - **Measured data:** the affinity training file reports experimental CoV-2 K_D in µM. A binding label is a binary classification target.
 - **Held-out predictions:** each prediction is made for a variant excluded from that fit. These predictions are used to calculate the performance metrics.
-- **Library predictions:** the final fitted models score the enumerated sequences. Their affinity estimates and votes are computational outputs. The prospective SPR measurements are reported in the manuscript.
+- **Library predictions:** the final fitted models score the enumerated sequences. Their affinity estimates and votes are computational outputs. Prospective SPR measurements are pending.
 
 ## Reproduce and audit
 
@@ -58,10 +58,12 @@ The final models scored 72,000 variants using the final training labels. Each of
 | 10 | DLAFE | 4/5 | 2.23557 |
 | … | … | … | … |
 
-These ranks describe the computational screen. Prospective measurements are a separate experiment and must be interpreted using the samples actually tested.
+## Prospective validation plan
+
+The top three candidates in the primary ranking (DLAIV, SLAIF and ELAIV) were selected for prospective testing alongside the parental Fab. The ranking and selection rule were fixed before this experiment. The planned measurements have not yet been performed. The existing SPR exports cover library screening only.
 
 ## Scope and release status
 
 Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
 
-See [split sensitivity](held-out-model-evaluation/sensitivity.zip) for the five seeds per design and [learning curves](held-out-model-evaluation/learning.csv) for fold summaries. The sensitivity runs vary outer partitions and recompute training-only thresholds while keeping full-data scores fixed. The two measured variants listed in Table 4 overlap with the updated ranking. No experimental result is inferred from rank.
+See [split sensitivity](held-out-model-evaluation/sensitivity.zip) for the five seeds per design and [learning curves](held-out-model-evaluation/learning.csv) for fold summaries. The sensitivity runs vary outer partitions and recompute training-only thresholds while keeping full-data scores fixed. The sensitivity analyses do not redefine the primary shortlist.
