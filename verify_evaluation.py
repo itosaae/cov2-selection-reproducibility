@@ -1,6 +1,7 @@
 """Recompute the headline held-out metrics and audit publication checksums."""
 
-from collections import Counter
+import csv
+from itertools import combinations
 import hashlib
 import json
 from pathlib import Path
@@ -56,6 +57,18 @@ def main():
             member = entry["archive_member"]
             check(hashlib.sha256(archive.read(member)).hexdigest() == entry["sha256"], f"{member}: checksum mismatch")
 
+    def audit_groups(mapping, n):
+        check(len(mapping) == n and set(mapping.values()) == set(range(1,6)), "Invalid folds")
+        for a,b in combinations(mapping, 2):
+            if sum(i != j for i,j in zip(a,b)) <= 1:
+                check(mapping[a] == mapping[b], "Close sequences cross outer folds")
+    with (ROOT/"held-out-model-evaluation/classification-outer-folds.csv").open() as handle:
+        rows = list(csv.DictReader(handle))
+    folds = {f"Co{i}_binding": {r["variant"]: int(r[f"cov{i}_fold"]) for r in rows} for i in (1,2)}
+    for mapping in folds.values():
+        audit_groups(mapping, 505)
+    for k in range(1,6):
+        audit_groups({r["variant"]:r["outer_fold"] for r in load("affinity_oof.json") if r["repeat"]==k},228)
     oof = load("classification_oof.json")
     train = {r["variant"]: r for r in load("classification_training.json")}
     metrics = load("evaluation_metrics.json")
@@ -70,9 +83,12 @@ def main():
         check(y == [train[r["variant"]][label_keys[target]] for r in records], "OOF labels differ from training")
         p = [r["oof_probability"] for r in records]
         decisions = [r["oof_decision"] for r in records]
-        cuts = Counter(r["threshold_train_oof"] for r in records)
-        check(all(n % 101 == 0 for n in cuts.values()), "Unexpected fold threshold multiplicities")
-        threshold = median(v for v, n in cuts.items() for _ in range(n // 101))
+        by_variant = folds[target]
+        cuts = {f: set() for f in range(1, 6)}
+        for r in records:
+            cuts[by_variant[r["variant"]]].add(r["threshold_train_oof"])
+        check(all(len(v) == 1 for v in cuts.values()), "Expected one cutoff per fold")
+        threshold = median(next(iter(v)) for v in cuts.values())
         final = next(r for r in catalog["classifiers"] if r["target"] == target and r["model"] == family)
         check(np.isclose(threshold, final["decision_threshold"], atol=1e-12, rtol=0), "Final cutoff differs")
         recalculated = {"roc_auc": roc_auc_score(y, p), "average_precision": average_precision_score(y, p),
