@@ -10,7 +10,7 @@
     "model_catalog.json": "bac1a82019bef24e3856d7e1de70cf281354903fd68072041be5932a8f7a6dcd",
     "fitted_models.zip": "81ddbe19aeb3a5ae1226be141152620beece95a40a8bb905078c4537bfd8580c",
     "selection.sqlite3": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3",
-    "selection_comparison.json": "85983933f60b877e1ca38dbfa7aafc3ede2c32cda5ea96855da13382fd24d04d"
+    "selection_comparison.json": "dd18ada7c14e8bda93c6049aea7a45aa1c2c89496f38f4257558b6eeb1db4354"
   },
   "artifact_paths": {
     "classification_training.json": "training-datasets/classification_training.json",
