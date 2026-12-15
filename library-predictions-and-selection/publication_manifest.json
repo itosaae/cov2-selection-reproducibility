@@ -7,7 +7,7 @@
     "evaluation_metrics.json": "6f45d7e13fd37be543c14ef2afd4c28d7914243c6507a77e634a445b3e81d2ab",
     "classification_oof.json": "27ddea3a0aab5a4409705cbc2901be3a587554709766d4f9730cf82df6e23a21",
     "affinity_oof.json": "8a67e2df8d3b1644500a43af4d224ebcd2c9380c20ac000ce3f25eec4a972ecc",
-    "model_catalog.json": "bac1a82019bef24e3856d7e1de70cf281354903fd68072041be5932a8f7a6dcd",
+    "model_catalog.json": "8294fc852ff8e159bbbb725e1e0c11b242d1b868b76e52dcf4e0c9c09a67c162",
     "fitted_models.zip": "81ddbe19aeb3a5ae1226be141152620beece95a40a8bb905078c4537bfd8580c",
     "selection.sqlite3": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3"
   },
