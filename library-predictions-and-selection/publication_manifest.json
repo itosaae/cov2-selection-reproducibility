@@ -12,28 +12,88 @@
     "fitted-models/fitted_models.zip": "f68a4009d59f8e02010939f2bd2afd6a4093ffc27bc4ce0bf1493e60fab59f48",
     "library-predictions-and-selection/selection.sqlite3": "22905e5694bb6fbbb1a44ae75e093a6ad2426ac8ecf5eace3729c7f82d300966"
   },
-  "label_delta": {
-    "variant": "KTGVD",
-    "assay": "CoV-1",
-    "well": "P07-89",
-    "roi": 347,
-    "old": 1,
-    "new": 0
-  },
-  "reanalysis_archive_sha256": "df84c1e819c2ab676f9d8d1efd5288f9d901379345aff8b045ef1dbe85b9c569",
+  "label_deltas": [
+    {
+      "assay": "CoV-1",
+      "variant": "DALLD",
+      "old": 1,
+      "new": 0
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "FDYAD",
+      "old": 1,
+      "new": 0
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "FIGAT",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "KAWIE",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "KTGVD",
+      "old": 1,
+      "new": 0
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "KYGVA",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "RRAFL",
+      "old": 1,
+      "new": 0
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "RRNIG",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "RRYAV",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "TIDST",
+      "old": 1,
+      "new": 0
+    },
+    {
+      "assay": "CoV-1",
+      "variant": "YGWVA",
+      "old": 1,
+      "new": 0
+    }
+  ],
+  "reanalysis_archive_sha256": "109d21823d5f9c2a64b556fc73c33dc2a92f3ca1f1506f3989aa1713d169de1d",
   "artifacts_sha256": {
-    "classification_training.json": "6f78f1dfb552bd7ead6785998e94aaf4f9be05669b623d33db962656ecc6e11e",
+    "classification_training.json": "ece24b4fff8384f58be30be36a0e22c8759287cdfc6a60653f781972f7c7f2f7",
     "affinity_training.json": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
-    "evaluation_metrics.json": "4659f49c21b25dae6d5a00e5c167675d856877aba3cb387cd71659f986ad6517",
-    "classification_oof.json": "380b2a58a9072572d2a98a1edc08cfb615da96d593a6349a811da0dd7ab1f77f",
+    "evaluation_metrics.json": "6f45d7e13fd37be543c14ef2afd4c28d7914243c6507a77e634a445b3e81d2ab",
+    "classification_oof.json": "27ddea3a0aab5a4409705cbc2901be3a587554709766d4f9730cf82df6e23a21",
     "affinity_oof.json": "8a67e2df8d3b1644500a43af4d224ebcd2c9380c20ac000ce3f25eec4a972ecc",
-    "model_catalog.json": "27115e28800258db4035d516d5f71e70a37284a50f3ac03b7c81820f6d346f8a",
-    "fitted_models.zip": "8b18249d770684f441d5c634799888f4d84d8d88ed9829335b774ef682ab4648",
-    "selection.sqlite3": "c14c53dfdedd70020fde8b98107f5946a29adfce70992892eb4ad966ba534447",
-    "conference_summary.csv": "a415b9d75acd626c42fbc879d8f495a2a22a1ba2c1d5d7b0ed625b6da76a8c95",
-    "conference_fold_metrics.csv": "e2f05f48491930a637df7508d94f3875bf615d1c2e850a95253387b5ce42e527",
-    "conference_oof_predictions.csv": "166758169c750d9d8a0866872997ee5b243de10fe787ee0f6c63b4ee36e10c20",
-    "selection_comparison.json": "5b71949c26d5b238109359c66e3decfe0f373aaa3db180c116a7cd90544d2513"
+    "model_catalog.json": "bac1a82019bef24e3856d7e1de70cf281354903fd68072041be5932a8f7a6dcd",
+    "fitted_models.zip": "81ddbe19aeb3a5ae1226be141152620beece95a40a8bb905078c4537bfd8580c",
+    "selection.sqlite3": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3",
+    "conference_summary.csv": "879f4b3c45390b730e16ee39a1c7659ff360815a4379fde1c4fc34bdd2e5e2d7",
+    "conference_fold_metrics.csv": "9e1acc67c691b6af7e5541253bd2f4eac77915dbfe38b258ab7c9413f50c3797",
+    "conference_oof_predictions.csv": "fb189f8157ef5ab5114f743c9c74612dae6b423ab9c80f0d4e1ca30411f95cf2",
+    "selection_comparison.json": "85983933f60b877e1ca38dbfa7aafc3ede2c32cda5ea96855da13382fd24d04d"
   },
   "artifact_paths": {
     "classification_training.json": "training-datasets/classification_training.json",

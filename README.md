@@ -39,9 +39,9 @@ In the original prospective selection, each of five classifier families cast one
 | 2 | DLAIV | 4/5 | 1.66924 |
 | 3 | SLAIF | 5/5 | 1.70758 |
 
-## KTGVD label correction
+## CoV-1 label review
 
-The active data and models incorporate the CoV-1-negative label for KTGVD. The rerun yielded 2,429 candidates with at least four votes. See the [comparison with the original selection](library-predictions-and-selection/selection_comparison.json) and the [updated conference-setting metrics](held-out-model-evaluation/conference_summary.csv). The table above documents the historical prospective selection.
+The active data and models incorporate the KTGVD correction and ten additional CoV-1 label revisions after review of the exported sensorgrams. Five variants changed from positive to negative and five from negative to positive in the follow-up review. STSID retains its prior label. The rerun yielded 2,201 candidates with at least four votes. See the [comparison with the original selection](library-predictions-and-selection/selection_comparison.json) and the [updated conference-setting metrics](held-out-model-evaluation/conference_summary.csv). The table above documents the historical prospective selection.
 
 ## Scope and release status
 
