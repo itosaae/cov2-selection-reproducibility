@@ -31,25 +31,27 @@ python3 refit_affinity.py training-datasets/affinity_training.json
 
 ## Downstream candidate selection
 
-In the original prospective selection, each of five classifier families cast one vote when its CoV-2 classifier predicts binding and its CoV-1 classifier predicts non-binding. These are model-family votes, not cross-validation fold votes. The 2,106 variants with four or five votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The table shows the top 10 candidates. The top three (EYRAF, DLAIV, and SLAIF) were taken forward for experimental testing. The measured prospective validation outcomes are not included.
+The final models scored 72,000 variants using the final training labels. Each of five classifier families cast one vote when its CoV-2 classifier predicted binding and its CoV-1 classifier predicted non-binding. The 2,201 variants with at least four votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The table shows the ten highest-ranked variants from this computational analysis.
 
 | Rank | Variant | Selectivity votes | Predicted CoV-2 K_D (µM) |
 | ---: | --- | ---: | ---: |
-| 1 | EYRAF | 4/5 | 1.66856 |
-| 2 | DLAIV | 4/5 | 1.66924 |
-| 3 | SLAIF | 5/5 | 1.70758 |
+| 1 | DLAIV | 5/5 | 1.66924 |
+| 2 | SLAIF | 4/5 | 1.70758 |
+| 3 | DLAFV | 4/5 | 1.73135 |
 | 4 | ELAIV | 5/5 | 1.74704 |
-| 5 | ELSAV | 5/5 | 1.75983 |
-| 6 | EDAIV | 4/5 | 1.78742 |
-| 7 | ELAFV | 5/5 | 1.84102 |
-| 8 | ELSIS | 5/5 | 1.85672 |
-| 9 | ELTFV | 4/5 | 1.97286 |
-| 10 | DLAVV | 4/5 | 1.97551 |
+| 5 | ELAFV | 5/5 | 1.84102 |
+| 6 | ELSIS | 4/5 | 1.85672 |
+| 7 | DLAVV | 4/5 | 1.97551 |
+| 8 | DLRLF | 4/5 | 2.11173 |
+| 9 | ELAVV | 5/5 | 2.12068 |
+| 10 | DLASV | 5/5 | 2.20120 |
 | … | … | … | … |
 
-## Analysis versions
+DLAFV is prioritized for follow-up SPR testing.
 
-The manuscript analysis yielded 2,201 candidates with at least four votes. The [selection comparison](library-predictions-and-selection/selection_comparison.json) records their relationship to the experimental shortlist. The table above documents the prospective candidate selection. The data and results used at the time of selection are available in the [prospective selection snapshot](https://github.com/itosaae/cov2-selection-reproducibility/tree/c600d59).
+## Prospective candidate selection
+
+The [prospective selection snapshot](https://github.com/itosaae/cov2-selection-reproducibility/tree/c600d59) records the ranking used to select EYRAF, DLAIV, and SLAIF for experimental testing. The [selection comparison](library-predictions-and-selection/selection_comparison.json) links those candidates to the final computational ranking.
 
 ## Scope and release status
 
