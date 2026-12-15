@@ -14,13 +14,6 @@
   "eligible_in_both": 1760,
   "newly_eligible": 441,
   "no_longer_eligible": 346,
-  "changed_co1_decisions_by_model": {
-    "additive_logistic": 3866,
-    "pairwise_logistic": 8322,
-    "extra_trees": 5166,
-    "xgboost": 5920,
-    "rbf_svm": 4617
-  },
   "historically_tested_variants": [
     {
       "variant": "EYRAF",
@@ -43,10 +36,5 @@
       "original_votes": 5,
       "reanalysis_votes": 4
     }
-  ],
-  "ktgvd_only": {
-    "at_least_4_votes": 2429,
-    "5_votes": 1044
-  },
-  "eligible_overlap_with_ktgvd_only": 1808
+  ]
 }
