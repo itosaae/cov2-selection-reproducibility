@@ -14,6 +14,6 @@ Ridge regression and RBF-SVR were evaluated on the same 219 measured affinities 
 
 **Binding classification across sequence encodings.** Average precision and ROC-AUC were computed from pooled held-out predictions for 505 CDR-L1 variants. The numbers of positive variants were 248 for SARS-CoV-1 and 241 for SARS-CoV-2. All encoding–classifier combinations used the classifier-family outer folds for the corresponding antigen.
 
-**SARS-CoV-2 affinity prediction across sequence encodings.** Bars show mean RMSE and Spearman correlation across one round of nested cross-validation for 219 variants. Error bars show the standard deviation across repeats.
+**SARS-CoV-2 affinity prediction across sequence encodings.** Bars show RMSE and Spearman’s ρ calculated from pooled out-of-fold predictions for 219 variants. Each variant contributed one prediction per encoding–regressor combination.
 
 **Held-out SARS-CoV-2 affinity predictions.** Each point represents one of 219 variants. Each variant contributes one held-out prediction.
