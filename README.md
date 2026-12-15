@@ -18,7 +18,7 @@ This research repository documents the 2025 sequence-based analysis of antibody 
 Python 3.11 with the pinned scientific packages reproduces the refits. The first two commands also work with Python 3.10+ and no third-party packages.
 
 ```sh
-python3 reproduce_selection.py --top 3
+python3 reproduce_selection.py --top 10
 python3 -m unittest discover -s reproducibility-tests -v
 python3 -m pip install -r requirements-classification.txt
 python3 verify_evaluation.py
@@ -31,17 +31,27 @@ python3 refit_affinity.py training-datasets/affinity_training.json
 
 ## Downstream candidate selection
 
-In the original prospective selection, each of five classifier families cast one vote when its CoV-2 classifier predicts binding and its CoV-1 classifier predicts non-binding. These are model-family votes, not cross-validation fold votes. The 2,106 variants with four or five votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The first three in the table below were taken forward for experimental testing. The measured prospective validation outcomes are not included.
+The final models scored 72,000 variants using the final training labels. Each of five classifier families cast one vote when its CoV-2 classifier predicted binding and its CoV-1 classifier predicted non-binding. The 2,201 variants with at least four votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The table shows the ten highest-ranked variants from this computational analysis.
 
 | Rank | Variant | Selectivity votes | Predicted CoV-2 K_D (µM) |
 | ---: | --- | ---: | ---: |
-| 1 | EYRAF | 4/5 | 1.66856 |
-| 2 | DLAIV | 4/5 | 1.66924 |
-| 3 | SLAIF | 5/5 | 1.70758 |
+| 1 | DLAIV | 5/5 | 1.66924 |
+| 2 | SLAIF | 4/5 | 1.70758 |
+| 3 | DLAFV | 4/5 | 1.73135 |
+| 4 | ELAIV | 5/5 | 1.74704 |
+| 5 | ELAFV | 5/5 | 1.84102 |
+| 6 | ELSIS | 4/5 | 1.85672 |
+| 7 | DLAVV | 4/5 | 1.97551 |
+| 8 | DLRLF | 4/5 | 2.11173 |
+| 9 | ELAVV | 5/5 | 2.12068 |
+| 10 | DLASV | 5/5 | 2.20120 |
+| … | … | … | … |
 
-## CoV-1 label review
+DLAFV is prioritized for follow-up SPR testing.
 
-The active data and models incorporate the KTGVD correction and ten additional CoV-1 label revisions after review of the exported sensorgrams. Five variants changed from positive to negative and five from negative to positive in the follow-up review. STSID retains its prior label. The rerun yielded 2,201 candidates with at least four votes. See the [comparison with the original selection](library-predictions-and-selection/selection_comparison.json) and the [updated conference-setting metrics](held-out-model-evaluation/conference_summary.csv). The table above documents the historical prospective selection.
+## Prospective candidate selection
+
+The [prospective selection snapshot](https://github.com/itosaae/cov2-selection-reproducibility/tree/c600d59) records the ranking used to select EYRAF, DLAIV, and SLAIF for experimental testing. The [selection comparison](library-predictions-and-selection/selection_comparison.json) links those candidates to the final computational ranking.
 
 ## Scope and release status
 
