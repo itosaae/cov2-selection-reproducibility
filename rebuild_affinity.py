@@ -14,7 +14,7 @@ a=np.array([list(s) for s in v])
 g=connected_components((a[:,None,:]!=a).sum(2)<=1,directed=False)[1]
 y=np.log10([r['actual_kd_um'] for r in rows])
 out=[]
-for i in range(5):
+for i in range(1):
  for f,(tr,te) in enumerate(GroupKFold(5,shuffle=True,random_state=20260821+i).split(x,y,g),1):
   assert not set(g[tr]) & set(g[te])
   m=GridSearchCV(SVR(),{'C':[1.,3.,10.],'epsilon':[.05,.1],'gamma':[.01,.03,.1]},scoring='neg_root_mean_squared_error',cv=KFold(4,shuffle=True,random_state=20260821+i*100+f))

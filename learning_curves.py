@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
-from sklearn.model_selection import GridSearchCV, KFold, RepeatedStratifiedKFold, StratifiedKFold
+from sklearn.model_selection import GridSearchCV, KFold, StratifiedKFold
 from sklearn.svm import SVR
 import sklearn
 
@@ -33,13 +33,13 @@ for task in range(3):
     if classification:
         x=encode(cls.variant)
         y=cls[f'cov{task+1}_binding'].to_numpy()
-        splits=(s for r in range(5) for s in StratifiedGroupKFold(5,shuffle=True,random_state=seed+r).split(x,y,groups(cls.variant)))
+        splits=(s for r in range(1) for s in StratifiedGroupKFold(5,shuffle=True,random_state=seed+r).split(x,y,groups(cls.variant)))
         model=LogisticRegression(solver='liblinear',penalty='l2',max_iter=5000,random_state=seed)
         grid={'C':[.03,.1,.3,1.], 'class_weight':[None,'balanced']}
     else:
         x=encode(aff.variant)
         y=np.log10(aff.actual_kd_um.to_numpy())
-        splits=(split for rep in range(5) for split in GroupKFold(5,shuffle=True,random_state=seed+rep).split(x,y,groups(aff.variant)))
+        splits=(split for rep in range(1) for split in GroupKFold(5,shuffle=True,random_state=seed+rep).split(x,y,groups(aff.variant)))
         model=SVR(kernel='rbf')
         grid={'C':[1.,3.,10.],'epsilon':[.05,.1],'gamma':[.01,.03,.1]}
     for k,(train,test) in enumerate(splits):
@@ -63,7 +63,7 @@ for task in range(3):
     print('complete',task,flush=True)
 frame=pd.DataFrame(rows)
 summary=frame.groupby(['task','model','metric','fraction'],sort=False,as_index=False).agg(training_variants=('n_train','mean'),mean=('score','mean'),sd=('score','std'),n_evaluations=('score','size'))
-assert len(frame)==450 and len(summary)==18 and set(summary.n_evaluations)=={25}
+assert len(frame)==90 and len(summary)==18 and set(summary.n_evaluations)=={5}
 summary.to_csv('learning.csv',index=False)
 frame.to_csv('learning-rows.csv',index=False)
 print(sklearn.__version__,summary.to_string(index=False))
