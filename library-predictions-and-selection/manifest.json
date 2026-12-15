@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "role": "post-hoc label-correction reanalysis",
-  "database_sha256": "c14c53dfdedd70020fde8b98107f5946a29adfce70992892eb4ad966ba534447",
+  "database_sha256": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3",
   "affinity_training": {
     "filename": "affinity_training.json",
     "sha256": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
     "records": 228
   },
   "library_count": 72000,
-  "at_least_4_votes": 2429,
-  "5_votes": 1044,
-  "top_tenth_count": 243,
-  "5_votes_in_top_tenth": 78
+  "at_least_4_votes": 2201,
+  "5_votes": 942,
+  "top_tenth_count": 221,
+  "5_votes_in_top_tenth": 83
 }

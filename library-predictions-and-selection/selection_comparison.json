@@ -6,20 +6,20 @@
     "5_votes_in_top_tenth": 77
   },
   "reanalysis": {
-    "at_least_4_votes": 2429,
-    "5_votes": 1044,
-    "top_tenth_count": 243,
-    "5_votes_in_top_tenth": 78
+    "at_least_4_votes": 2201,
+    "5_votes": 942,
+    "top_tenth_count": 221,
+    "5_votes_in_top_tenth": 83
   },
-  "eligible_in_both": 1812,
-  "newly_eligible": 617,
-  "no_longer_eligible": 294,
+  "eligible_in_both": 1760,
+  "newly_eligible": 441,
+  "no_longer_eligible": 346,
   "changed_co1_decisions_by_model": {
-    "additive_logistic": 2113,
-    "pairwise_logistic": 10598,
-    "extra_trees": 4905,
-    "xgboost": 4151,
-    "rbf_svm": 1284
+    "additive_logistic": 3866,
+    "pairwise_logistic": 8322,
+    "extra_trees": 5166,
+    "xgboost": 5920,
+    "rbf_svm": 4617
   },
   "historically_tested_variants": [
     {
@@ -27,21 +27,26 @@
       "original_rank": 1,
       "reanalysis_rank": null,
       "original_votes": 4,
-      "reanalysis_votes": 3
+      "reanalysis_votes": 1
     },
     {
       "variant": "DLAIV",
       "original_rank": 2,
-      "reanalysis_rank": 3,
+      "reanalysis_rank": 1,
       "original_votes": 4,
       "reanalysis_votes": 5
     },
     {
       "variant": "SLAIF",
       "original_rank": 3,
-      "reanalysis_rank": 4,
+      "reanalysis_rank": 2,
       "original_votes": 5,
       "reanalysis_votes": 4
     }
-  ]
+  ],
+  "ktgvd_only": {
+    "at_least_4_votes": 2429,
+    "5_votes": 1044
+  },
+  "eligible_overlap_with_ktgvd_only": 1808
 }
