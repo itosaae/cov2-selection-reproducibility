@@ -58,10 +58,6 @@ The final models scored 72,000 variants using the final training labels. Each of
 | 10 | DLAFE | 4/5 | 2.23557 |
 | … | … | … | … |
 
-## Prospective validation plan
-
-The top three candidates in the primary ranking (DLAIV, SLAIF and ELAIV) were selected for prospective testing alongside the parental Fab. The ranking and selection rule were fixed before this experiment. The planned measurements have not yet been performed. The existing SPR exports cover library screening only.
-
 ## Scope and release status
 
 Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
