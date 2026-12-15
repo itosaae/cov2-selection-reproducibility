@@ -139,14 +139,14 @@
         "model__C": 1.0,
         "model__class_weight": null
       },
-      "decision_threshold": 0.4366142571082382,
+      "decision_threshold": 0.4613303150003946,
       "training_n": 505,
       "positive_n": 248,
       "training_5fold_mean_average_precision": 0.7909217977225094,
       "final_tuning_cv_seed": 20265821,
-      "library_predicted_positive_n": 39003,
+      "library_predicted_positive_n": 37166,
       "archive_member": "Co1_additive_logistic.joblib",
-      "sha256": "928d8a749ff2490ce66ff234e59ebe3389ea266f8d2e6df83815ce013a420d89"
+      "sha256": "acde6be6d2ac52f4aa582f096ebe4aecb815d03c85d115d284d891dd55ad3c72"
     },
     {
       "target": "Co1_binding",
@@ -177,14 +177,14 @@
         "model__C": 0.03,
         "model__penalty": "l2"
       },
-      "decision_threshold": 0.48929830001123303,
+      "decision_threshold": 0.4946017349164968,
       "training_n": 505,
       "positive_n": 248,
       "training_5fold_mean_average_precision": 0.7900493407761824,
       "final_tuning_cv_seed": 20265822,
-      "library_predicted_positive_n": 37530,
+      "library_predicted_positive_n": 36255,
       "archive_member": "Co1_pairwise_logistic.joblib",
-      "sha256": "1092ae89460cbd331fcc5933589c8ed66b6fc8b02a9a2ffdd987b38764f57417"
+      "sha256": "dcf2ece9ee167442b35a29dba9fa79dee9c04e9653c196c7b4f23a40ce15118d"
     },
     {
       "target": "Co1_binding",
@@ -218,14 +218,14 @@
         "model__max_features": "sqrt",
         "model__min_samples_leaf": 7
       },
-      "decision_threshold": 0.48778423623859535,
+      "decision_threshold": 0.5019551487375732,
       "training_n": 505,
       "positive_n": 248,
       "training_5fold_mean_average_precision": 0.7874306016269647,
       "final_tuning_cv_seed": 20265823,
-      "library_predicted_positive_n": 37823,
+      "library_predicted_positive_n": 35513,
       "archive_member": "Co1_extra_trees.joblib",
-      "sha256": "e85f8295b0e7161d4ac317f26b5ef39f6a3dce30f8e20f0d6bf81d5e48a3d458"
+      "sha256": "457f5f00339d7449ae5c3cab69039c86abc8432c2f50765ebd77ff2e327d57e9"
     },
     {
       "target": "Co1_binding",
@@ -279,14 +279,14 @@
         "model__max_depth": 3,
         "model__n_estimators": 250
       },
-      "decision_threshold": 0.5341854095458984,
+      "decision_threshold": 0.5072724223136902,
       "training_n": 505,
       "positive_n": 248,
       "training_5fold_mean_average_precision": 0.798429096481222,
       "final_tuning_cv_seed": 20265824,
-      "library_predicted_positive_n": 32643,
+      "library_predicted_positive_n": 34171,
       "archive_member": "Co1_xgboost.joblib",
-      "sha256": "6956b6bed75d86938eea4679804b46390de930f7f360933dfc21333d380c4278"
+      "sha256": "03057f4aa5d507f746a4538a535c62b3999a8c10e07302fea13a5e0de8154bb8"
     },
     {
       "target": "Co1_binding",
@@ -317,14 +317,14 @@
         "model__class_weight": "balanced",
         "model__gamma": 0.1
       },
-      "decision_threshold": 0.5085041372252718,
+      "decision_threshold": 0.44537758985438564,
       "training_n": 505,
       "positive_n": 248,
       "training_5fold_mean_average_precision": 0.7897494883483221,
       "final_tuning_cv_seed": 20265825,
-      "library_predicted_positive_n": 34332,
+      "library_predicted_positive_n": 39435,
       "archive_member": "Co1_rbf_svm.joblib",
-      "sha256": "42492ef8d88fea4b26f350baa3f8cb030aa8d27a33d2e35a532b3ada45616ad6"
+      "sha256": "3a8581b47d4ff320aa4f945ff7f1e888e96b32856026ca24e33e0992daab6b09"
     },
     {
       "target": "Co2_binding",
@@ -354,14 +354,14 @@
         "model__C": 0.3,
         "model__class_weight": "balanced"
       },
-      "decision_threshold": 0.4854607159086131,
+      "decision_threshold": 0.5499100999562967,
       "training_n": 505,
       "positive_n": 241,
       "training_5fold_mean_average_precision": 0.765750009060932,
       "final_tuning_cv_seed": 20265921,
-      "library_predicted_positive_n": 35674,
+      "library_predicted_positive_n": 29157,
       "archive_member": "Co2_additive_logistic.joblib",
-      "sha256": "75fd376cc14c4fbc3ac1e4fd4c767d6755c77a02c39b2dde2e895b47f616ed79"
+      "sha256": "ec05e7dd5c4c5ea209285d195acb9c315601e9fdfdc9d79de4dece13735c69c2"
     },
     {
       "target": "Co2_binding",
@@ -392,14 +392,14 @@
         "model__C": 0.3,
         "model__penalty": "l1"
       },
-      "decision_threshold": 0.4586035892696523,
+      "decision_threshold": 0.5214129202635782,
       "training_n": 505,
       "positive_n": 241,
       "training_5fold_mean_average_precision": 0.7604792063731923,
       "final_tuning_cv_seed": 20265922,
-      "library_predicted_positive_n": 40867,
+      "library_predicted_positive_n": 32946,
       "archive_member": "Co2_pairwise_logistic.joblib",
-      "sha256": "dd42995d0e7fcd38bde0297ecd850f9c9f91edb911bbedcce4119071d17ac28f"
+      "sha256": "152d9f2cb2a147cb73cb682a241a086b32039e06d05518d0e4c954edd2a95918"
     },
     {
       "target": "Co2_binding",
@@ -433,14 +433,14 @@
         "model__max_features": "sqrt",
         "model__min_samples_leaf": 7
       },
-      "decision_threshold": 0.5502572321047511,
+      "decision_threshold": 0.44762623018515824,
       "training_n": 505,
       "positive_n": 241,
       "training_5fold_mean_average_precision": 0.7430976862503558,
       "final_tuning_cv_seed": 20265923,
-      "library_predicted_positive_n": 26483,
+      "library_predicted_positive_n": 43950,
       "archive_member": "Co2_extra_trees.joblib",
-      "sha256": "542ee4882aa76db0f7838d205f75361c009c73f94f2b8647e58df63167b92dcb"
+      "sha256": "cc553b8debdbc3bfa4d670e4ea6530d94b83d3e22163c22a8b3f596ae821d0c5"
     },
     {
       "target": "Co2_binding",
@@ -494,14 +494,14 @@
         "model__max_depth": 2,
         "model__n_estimators": 250
       },
-      "decision_threshold": 0.5500122308731079,
+      "decision_threshold": 0.6130163669586182,
       "training_n": 505,
       "positive_n": 241,
       "training_5fold_mean_average_precision": 0.7579999448378141,
       "final_tuning_cv_seed": 20265924,
-      "library_predicted_positive_n": 28687,
+      "library_predicted_positive_n": 24345,
       "archive_member": "Co2_xgboost.joblib",
-      "sha256": "39282684b336bcc54b2357b152effc85f5924c515d3e8d54d48c7e72ad42e248"
+      "sha256": "f4105d0b49070f4d571a61b9927c0874769d0ba7bc16ea28420fc4d8d00b6dbe"
     },
     {
       "target": "Co2_binding",
@@ -532,14 +532,14 @@
         "model__class_weight": null,
         "model__gamma": 0.01
       },
-      "decision_threshold": 0.4485754079275176,
+      "decision_threshold": 0.421370449752087,
       "training_n": 505,
       "positive_n": 241,
       "training_5fold_mean_average_precision": 0.7548798833129144,
       "final_tuning_cv_seed": 20265925,
-      "library_predicted_positive_n": 36060,
+      "library_predicted_positive_n": 38529,
       "archive_member": "Co2_rbf_svm.joblib",
-      "sha256": "6060cc108ed499774293dd9886ccead9828fc8a95d213810b589af93a17f1e81"
+      "sha256": "d333300abf1d1a0149da21b72dc4066e947e0c2fcc3f67848af3e86766c802a8"
     }
   ],
   "affinity_regressor": {
