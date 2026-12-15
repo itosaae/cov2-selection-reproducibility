@@ -1,17 +1,23 @@
 # Antibody CDR-L1 binding and affinity: data and models
 
-This research repository documents the 2025 sequence-based analysis of antibody binding to SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It provides the available original assay exports, processed training datasets, fitted models, held-out evaluation, and reference library predictions. The candidate shortlist is one downstream result.
+This repository accompanies the study of antibody selectivity between SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It connects SPR screening exports, the datasets used for training, held-out model evaluation, and the final computational candidate ranking.
 
-## What to open
+## Start with the result you want to check
 
-| Resource | What is available |
-| --- | --- |
-| [SPR measurement exports](spr-measurement-exports/README.md) | Data tables for binding, immobilization, and long/short analysis windows, indexed by screen run. |
-| [Training datasets](training-datasets/) | [CoV-1 and CoV-2 binding labels for 505 variants](training-datasets/classification_training.json) and [CoV-2 measured K_D for 228 variants](training-datasets/affinity_training.json). |
-| [Fitted models](fitted-models/) | [Model guide](MODEL_CARD.md), [settings and coefficients](fitted-models/model_catalog.json), and [11 fitted pipelines](fitted-models/fitted_models.zip). |
-| [Held-out model evaluation](held-out-model-evaluation/) | [Performance metrics](held-out-model-evaluation/evaluation_metrics.json), [classification OOF predictions](held-out-model-evaluation/classification_oof.json), and [affinity OOF predictions](held-out-model-evaluation/affinity_oof.json). |
-| [Library predictions and selection](library-predictions-and-selection/) | [72,000-variant SQLite snapshot](library-predictions-and-selection/selection.sqlite3), the reference ranking, SQL examples, and [source checksums](library-predictions-and-selection/publication_manifest.json). |
-| [Reproducibility tests](reproducibility-tests/) | Tests for dataset hashes, the candidate ranking, and the measured affinity snapshot. |
+| What you want to check | Open this first | What you will find |
+| --- | --- | --- |
+| SPR library screening records | [SPR export index](spr-measurement-exports/README.md) | Excel exports for the three screening runs, including immobilization and kinetic fitting tables. |
+| What went into training | [Training data and label definitions](training-datasets/README.md) | Binding labels for 505 variants and measured CoV-2 affinity for 228 variants. The five-residue variant identifier joins the processed datasets. |
+| Figure 4 and classifier performance | [Evaluation metrics](held-out-model-evaluation/evaluation_metrics.json) | Summary metrics from out-of-fold predictions. The [evaluation guide](held-out-model-evaluation/README.md) describes the individual predictions behind the ROC and affinity plots. |
+| Supplementary encoding comparisons | [Classification metrics](held-out-model-evaluation/encoding-classification-metrics.csv) and [affinity metrics](held-out-model-evaluation/encoding-affinity-metrics.csv) | The binding comparison uses common outer folds within each antigen. The affinity comparison uses the same 219 variants across encodings. |
+| Table 3 and final candidate ranking | [Ranking and vote rule](#downstream-candidate-selection) | The top candidates, their votes, and their predicted CoV-2 affinity. The [selection archive](library-predictions-and-selection/) contains the full computational results. |
+| Model settings or saved models | [Model files and field definitions](fitted-models/README.md) | The catalog documents feature encoding, model settings, and classification cutoffs. The separate ZIP contains the eleven fitted models. |
+
+### How to read the values
+
+- **Measured data:** the affinity training file reports experimental CoV-2 K_D in µM. A binding label is a binary classification target.
+- **Held-out predictions:** each prediction is made for a variant excluded from that fit. These predictions are used to calculate the performance metrics.
+- **Library predictions:** the final fitted models score the enumerated sequences. Their affinity estimates and votes are computational outputs. The prospective SPR measurements are reported in the manuscript.
 
 ## Reproduce and audit
 

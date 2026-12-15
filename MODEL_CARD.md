@@ -9,16 +9,16 @@ All eleven final pipelines use the same five ordered antibody CDR-L1 residues. E
 
 ## What is inside
 
-| Family | Structure | What to inspect |
-| --- | --- | --- |
-| Additive logistic | L2-regularized logistic regression on one-hot columns | Intercept and nonzero logit coefficients |
-| Pairwise logistic | One-hot main effects plus degree-two interaction features; regularized logistic fit | Fitted main- and pair-term coefficients |
-| Extra Trees | Ensemble of 250 randomized classification trees | Trees in the fitted bundle; impurity-based importance summary |
-| XGBoost | Ensemble of boosted trees; binary-logistic objective | Booster in the fitted bundle; fitted feature-importance summary |
-| RBF-SVM | Radial-basis classifier with probability estimates enabled | Support vectors in fitted bundle; effective gamma in catalog |
-| RBF-SVR | Radial-basis regression, C = 10, gamma = 0.01, epsilon = 0.1 | Trained support vectors in fitted bundle; exact settings in catalog |
+| Family | Structure |
+| --- | --- |
+| Additive logistic | L2-regularized logistic regression on one-hot columns |
+| Pairwise logistic | Regularized logistic regression with one-hot main effects and pairwise features |
+| Extra Trees | Ensemble of randomized classification trees |
+| XGBoost | Boosted trees with a binary-logistic objective |
+| RBF-SVM | Radial-basis classifier with probability estimates enabled |
+| RBF-SVR | Radial-basis regression with C = 10, gamma = 0.01, and epsilon = 0.1 |
 
-The [JSON catalog](fitted-models/model_catalog.json) records the estimator classes and full constructor settings, selected parameters, training counts, software-compatible model filenames, and per-classifier decision thresholds. XGBoost uses its default NaN missing-value sentinel, omitted from JSON. Classifier decisions use the rule `P(binding) >= threshold`. The thresholds are the medians of train-side MCC cutoffs from the five outer splits, not a shared 0.5 threshold. Logistic coefficients reflect this feature coding and regularization; they are not causal or experimental mutational effects. Tree importance measures are not comparable to coefficients and do not indicate the direction of an effect.
+The [model file guide](fitted-models/README.md) describes the settings and fitted archives. Classifiers call a variant positive when its predicted binding probability reaches the model-specific threshold. Each final threshold is the median of the train-side MCC cutoffs from the five outer splits.
 
 ## How evaluation is recorded
 
