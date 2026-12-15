@@ -67,7 +67,7 @@ def main():
     folds = {f"Co{i}_binding": {r["variant"]: int(r[f"cov{i}_fold"]) for r in rows} for i in (1,2)}
     for mapping in folds.values():
         audit_groups(mapping, 505)
-    for k in range(1,6):
+    for k in (1,):
         audit_groups({r["variant"]:r["outer_fold"] for r in load("affinity_oof.json") if r["repeat"]==k},228)
     oof = load("classification_oof.json")
     train = {r["variant"]: r for r in load("classification_training.json")}
@@ -99,16 +99,15 @@ def main():
 
     affinity = {r["variant"]: r["actual_kd_um"] for r in load("affinity_training.json")}
     predictions = load("affinity_oof.json")
-    check(len(affinity) == 228 and len(predictions) == 1140, "Unexpected affinity cohort size")
-    check({r["repeat"] for r in predictions} == set(range(1, 6)), "Unexpected repeat IDs")
-    repeats = []
-    for i in range(1, 6):
-        rows = [r for r in predictions if r["repeat"] == i]
-        by_variant = {r["variant"]: r["predicted_log10_kd_um"] for r in rows}
-        check(len(rows) == 228 and by_variant.keys() == affinity.keys(), "Incomplete held-out predictions")
-        repeats.append([by_variant[v] for v in affinity])
+    check(len(affinity) == len(predictions) == 228, "Unexpected affinity cohort size")
+    check({r["repeat"] for r in predictions} == {1}, "Unexpected repeat IDs")
+    by_variant = {r["variant"]: r["predicted_log10_kd_um"] for r in predictions}
+    check(by_variant.keys() == affinity.keys(), "Incomplete held-out predictions")
     y = np.log10(list(affinity.values()))
-    pred = np.mean(repeats, axis=0)
+    pred = np.array([by_variant[v] for v in affinity])
+    with (ROOT/"held-out-model-evaluation/learning-rows.csv").open() as f:
+        learning = list(csv.DictReader(f))
+    check(len(learning) == len({(r["task"],r["fraction"],r["outer_fold"]) for r in learning}) == 90 and all(r["repeat"]=="1" for r in learning), "Unexpected learning curve folds")
     reported = metrics["affinity_pooled_oof"]
     regression_metrics = {"rmse_log10": root_mean_squared_error(y, pred), "spearman": spearmanr(y, pred).statistic}
     for name, value in regression_metrics.items():

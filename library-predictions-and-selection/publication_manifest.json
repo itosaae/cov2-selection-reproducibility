@@ -4,15 +4,26 @@
   "artifacts_sha256": {
     "classification_training.json": "ece24b4fff8384f58be30be36a0e22c8759287cdfc6a60653f781972f7c7f2f7",
     "affinity_training.json": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
-    "evaluation_metrics.json": "fdcac77933dcda5086b17734201138a18a64394c0f9dd376aac8c0d251ef3865",
+    "evaluation_metrics.json": "61a0db2abc198dc955516818256bc81a602dd6adca34243cc1ea74c01e9a2fc4",
     "classification_oof.json": "8c7a0f8f9980de32070e3fde477e32b6919d87eadd72d4d7b643cd2347749849",
-    "affinity_oof.json": "81931fb6db766b6ea2e27adb1f55f7eb8029824f251b8e27a5af05d15d01ab8e",
+    "affinity_oof.json": "c20b8a192c5c704a1d0601b0f835525806ad82e5902b2cb5b58964f9ffc3c8cf",
     "model_catalog.json": "1a169bc7ae27d8b545218f38347452e5e4de26e9f1a2682f8642603f93ecf52c",
     "fitted_models.zip": "a78be1b053ef088607c891fd40d8d5a50f13ffeb6f50137dd69ea8b464e6584c",
     "selection.sqlite3": "d3559ff02eef94086d6f67f52b2302c96bc8cdb11f5f9fc52416c7314c470617",
     "classification-outer-folds.csv": "0e9e2448f21b13b72fcb964c730df41553c55701e19a56b943a3dcdfd888a694",
-    "CoVFab_encoding_comparison.zip": "4020e1edc1d723845792056388dc957482ed1bf8a676a0a785ccca770f57fbba",
-    "encoding-classification-metrics.csv": "d93ab23fdd4593c503ac042aeac9a897f20f882cc77359734c5aba639f1cc22a"
+    "CoVFab_encoding_comparison.zip": "baca24db5767d0edbdbb7b6487a472604aec9b44cdbb98a74bdb536af2f19859",
+    "encoding-classification-metrics.csv": "d93ab23fdd4593c503ac042aeac9a897f20f882cc77359734c5aba639f1cc22a",
+    "Fig4.pdf": "54250ffb5b5e3ad8c56865ab5a310f3a2faf5adb827f113957e9fb3bd49d11c1",
+    "Fig6.pdf": "76fc8b7e5b37d52501a8531b5c50527a9a62c22e97b7d5098ad54d9267f6bfb0",
+    "CoVFab_binding_encoding_comparison.pdf": "3096a53038fafb00f1bfd4655cfb9021641d039f04c63f746f689e387ca53235",
+    "CoVFab_binding_encoding_comparison.png": "b69f169bfc5a5cf243014c46057fab3c9c919014bd9de4529c513c26f70f8b37",
+    "CoVFab_affinity_RBF_SVR_parity.png": "6a6c031cb681ce35d3e3cfdeed76f7f05bfa9e39d9424fb344d1d31b9f1d2725",
+    "learning-rows.csv": "2e2cbba7d3885cccd48126149bddb568680eaecfc0d5458b1c9e7b9207e1b8f0",
+    "CoVFab_affinity_RBF_SVR_parity.pdf": "970762a8f0d8c058cbab7bff66c8bfbc77ca32b4776d4cee53297c3396093e97",
+    "learning.csv": "0448be01c2e1688c2663f2a68bbaf7bc24edc8f5481386aa44f08712884ba8d4",
+    "encoding-affinity-metrics.csv": "1cfd3dea08658183f765094a5f740a98cbaac5e3fe7c685b54b1c0f4b7788e9e",
+    "CoVFab_affinity_encoding_comparison.png": "d63cf34522233d44e1bd88ce76dd791d945ae3d83fc3829c98ffe7e0108115fc",
+    "CoVFab_affinity_encoding_comparison.pdf": "43a007ca81476e940c03e930e5fd4f917a4fcd5bf9746c5886ab41e5f1318264"
   },
   "artifact_paths": {
     "classification_training.json": "training-datasets/classification_training.json",
@@ -25,6 +36,17 @@
     "selection.sqlite3": "library-predictions-and-selection/selection.sqlite3",
     "classification-outer-folds.csv": "held-out-model-evaluation/classification-outer-folds.csv",
     "CoVFab_encoding_comparison.zip": "held-out-model-evaluation/CoVFab_encoding_comparison.zip",
-    "encoding-classification-metrics.csv": "held-out-model-evaluation/encoding-classification-metrics.csv"
+    "encoding-classification-metrics.csv": "held-out-model-evaluation/encoding-classification-metrics.csv",
+    "Fig4.pdf": "held-out-model-evaluation/Fig4.pdf",
+    "Fig6.pdf": "held-out-model-evaluation/Fig6.pdf",
+    "CoVFab_binding_encoding_comparison.pdf": "held-out-model-evaluation/CoVFab_binding_encoding_comparison.pdf",
+    "CoVFab_binding_encoding_comparison.png": "held-out-model-evaluation/CoVFab_binding_encoding_comparison.png",
+    "CoVFab_affinity_RBF_SVR_parity.png": "held-out-model-evaluation/CoVFab_affinity_RBF_SVR_parity.png",
+    "learning-rows.csv": "held-out-model-evaluation/learning-rows.csv",
+    "CoVFab_affinity_RBF_SVR_parity.pdf": "held-out-model-evaluation/CoVFab_affinity_RBF_SVR_parity.pdf",
+    "learning.csv": "held-out-model-evaluation/learning.csv",
+    "encoding-affinity-metrics.csv": "held-out-model-evaluation/encoding-affinity-metrics.csv",
+    "CoVFab_affinity_encoding_comparison.png": "held-out-model-evaluation/CoVFab_affinity_encoding_comparison.png",
+    "CoVFab_affinity_encoding_comparison.pdf": "held-out-model-evaluation/CoVFab_affinity_encoding_comparison.pdf"
   }
 }
