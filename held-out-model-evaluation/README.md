@@ -1,5 +1,7 @@
 # Held-out model evaluation
 
+Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seeds 20260821–20260825. Inner folds were ungrouped. The grouped analysis was adopted after examining alternative partitions and is retrospective.
+
 | File | Contents |
 | --- | --- |
 | [classification_oof.json](classification_oof.json) | 5,050 held-out predictions: 505 variants per target and model family. `actual` is the processed label; `oof_probability` is the positive-class probability; `threshold_train_oof` and `oof_decision` record the train-side cutoff and binary call. |

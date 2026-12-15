@@ -4,12 +4,15 @@
   "artifacts_sha256": {
     "classification_training.json": "ece24b4fff8384f58be30be36a0e22c8759287cdfc6a60653f781972f7c7f2f7",
     "affinity_training.json": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
-    "evaluation_metrics.json": "6f45d7e13fd37be543c14ef2afd4c28d7914243c6507a77e634a445b3e81d2ab",
-    "classification_oof.json": "27ddea3a0aab5a4409705cbc2901be3a587554709766d4f9730cf82df6e23a21",
-    "affinity_oof.json": "8a67e2df8d3b1644500a43af4d224ebcd2c9380c20ac000ce3f25eec4a972ecc",
-    "model_catalog.json": "8294fc852ff8e159bbbb725e1e0c11b242d1b868b76e52dcf4e0c9c09a67c162",
-    "fitted_models.zip": "81ddbe19aeb3a5ae1226be141152620beece95a40a8bb905078c4537bfd8580c",
-    "selection.sqlite3": "02f706f0f5f2a6ac6e8922b5b9081254b39aef2ca391ac2d06f277f3138239a3"
+    "evaluation_metrics.json": "fdcac77933dcda5086b17734201138a18a64394c0f9dd376aac8c0d251ef3865",
+    "classification_oof.json": "8c7a0f8f9980de32070e3fde477e32b6919d87eadd72d4d7b643cd2347749849",
+    "affinity_oof.json": "81931fb6db766b6ea2e27adb1f55f7eb8029824f251b8e27a5af05d15d01ab8e",
+    "model_catalog.json": "1a169bc7ae27d8b545218f38347452e5e4de26e9f1a2682f8642603f93ecf52c",
+    "fitted_models.zip": "a78be1b053ef088607c891fd40d8d5a50f13ffeb6f50137dd69ea8b464e6584c",
+    "selection.sqlite3": "d3559ff02eef94086d6f67f52b2302c96bc8cdb11f5f9fc52416c7314c470617",
+    "classification-outer-folds.csv": "0e9e2448f21b13b72fcb964c730df41553c55701e19a56b943a3dcdfd888a694",
+    "CoVFab_encoding_comparison.zip": "282771db3365030ad8473322b8017a158776a12461b06d5a941bc32440f034e5",
+    "encoding-classification-metrics.csv": "d93ab23fdd4593c503ac042aeac9a897f20f882cc77359734c5aba639f1cc22a"
   },
   "artifact_paths": {
     "classification_training.json": "training-datasets/classification_training.json",
@@ -19,6 +22,9 @@
     "affinity_oof.json": "held-out-model-evaluation/affinity_oof.json",
     "model_catalog.json": "fitted-models/model_catalog.json",
     "fitted_models.zip": "fitted-models/fitted_models.zip",
-    "selection.sqlite3": "library-predictions-and-selection/selection.sqlite3"
+    "selection.sqlite3": "library-predictions-and-selection/selection.sqlite3",
+    "classification-outer-folds.csv": "held-out-model-evaluation/classification-outer-folds.csv",
+    "CoVFab_encoding_comparison.zip": "held-out-model-evaluation/CoVFab_encoding_comparison.zip",
+    "encoding-classification-metrics.csv": "held-out-model-evaluation/encoding-classification-metrics.csv"
   }
 }

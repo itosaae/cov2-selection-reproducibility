@@ -1,5 +1,7 @@
 # Antibody CDR-L1 binding and affinity: data and models
 
+Within each analysis cohort, connected components of five-residue sequences differing at most at one position per edge were kept together in outer folds. For classification, 505 sequences formed 423 components. StratifiedGroupKFold used seed 20260821 separately per antigen. Regression used shuffled GroupKFold with seeds 20260821–20260825. Inner folds were ungrouped. The grouped analysis was adopted after examining alternative partitions and is retrospective.
+
 This repository accompanies the study of antibody selectivity between SARS-CoV-1 and SARS-CoV-2 nucleocapsid antigens. It connects SPR screening exports, the datasets used for training, held-out model evaluation, and the final computational candidate ranking.
 
 ## Start with the result you want to check
@@ -28,6 +30,9 @@ python3 reproduce_selection.py --top 10
 python3 -m unittest discover -s reproducibility-tests -v
 python3 -m pip install -r requirements-classification.txt
 python3 verify_evaluation.py
+python3 rebuild_classification.py --jobs 3
+python3 rebuild_affinity.py
+python3 learning_curves.py
 python3 refit_classification.py
 python3 refit_affinity.py training-datasets/affinity_training.json
 ```
@@ -37,26 +42,26 @@ python3 refit_affinity.py training-datasets/affinity_training.json
 
 ## Downstream candidate selection
 
-The final models scored 72,000 variants using the final training labels. Each of five classifier families cast one vote when its CoV-2 classifier predicted binding and its CoV-1 classifier predicted non-binding. The 2,201 variants with at least four votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The table shows the ten highest-ranked variants from this computational analysis.
+The final models scored 72,000 variants using the final training labels. Each of five classifier families cast one vote when its CoV-2 classifier predicted binding and its CoV-1 classifier predicted non-binding. The 1,799 variants with at least four votes were ranked by ascending predicted log10(K_D in µM), with alphabetical tie-breaking. The table shows the ten highest-ranked variants from this computational analysis.
 
 | Rank | Variant | Selectivity votes | Predicted CoV-2 K_D (µM) |
 | ---: | --- | ---: | ---: |
 | 1 | DLAIV | 5/5 | 1.66924 |
 | 2 | SLAIF | 4/5 | 1.70758 |
-| 3 | DLAFV | 4/5 | 1.73135 |
-| 4 | ELAIV | 5/5 | 1.74704 |
-| 5 | ELAFV | 5/5 | 1.84102 |
-| 6 | ELSIS | 4/5 | 1.85672 |
-| 7 | DLAVV | 4/5 | 1.97551 |
-| 8 | DLRLF | 4/5 | 2.11173 |
-| 9 | ELAVV | 5/5 | 2.12068 |
-| 10 | DLASV | 5/5 | 2.20120 |
+| 3 | ELAIV | 4/5 | 1.74704 |
+| 4 | ELAFV | 5/5 | 1.84102 |
+| 5 | ELSIS | 4/5 | 1.85672 |
+| 6 | DLRLF | 4/5 | 2.11173 |
+| 7 | ELAVV | 5/5 | 2.12068 |
+| 8 | FDAAF | 4/5 | 2.15522 |
+| 9 | DLASV | 5/5 | 2.20120 |
+| 10 | DLAFE | 4/5 | 2.23557 |
 | … | … | … | … |
 
-DLAFV is prioritized for follow-up SPR testing.
-
-The table summarizes the final computational analysis. The earlier prospective SPR experiment used a separate candidate shortlist.
+These ranks describe the computational screen. Prospective measurements are a separate experiment and must be interpreted using the samples actually tested.
 
 ## Scope and release status
 
 Computational inputs are ordered five-residue antibody CDR-L1 segments. The SPR tables are publication copies of workbook exports, not instrument-native acquisition files. Calendar dates, personnel names, and workbook metadata are not needed to interpret the measurements and are not included in these copies. Numerical continuous-time traces and original prospective-validation files are not included. Held-out model evaluation is distinct from prospective experimental validation. This repository is to remain **private** until the study authors approve public release; citation and license terms are pending.
+
+See [split sensitivity](held-out-model-evaluation/sensitivity.zip) for the five seeds per design and [learning curves](held-out-model-evaluation/learning.csv) for fold summaries. The sensitivity runs vary outer partitions and recompute training-only thresholds while keeping full-data scores fixed. The two measured variants listed in Table 4 overlap with the updated ranking. No experimental result is inferred from rank.

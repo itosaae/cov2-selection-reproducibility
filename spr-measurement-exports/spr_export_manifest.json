@@ -248,8 +248,8 @@
       "run_id": "run-02",
       "training_plate_index": 2,
       "archive": "spr-screen-run-02.zip",
-      "bytes": 866849,
-      "sha256": "5f5c97f768d49b4f257be7637101a7a3a56b4a092d0dbcd40eb14d1a503ccd15",
+      "bytes": 866786,
+      "sha256": "32fef3c5bca72b3e0240d3d6ce47a13731bb609152538b7659ed623ca71c1a9c",
       "workbook_exports": [
         {
           "type": "cov1-kinetics",
@@ -341,7 +341,7 @@
               "cached_formula_cells": 0
             }
           ],
-          "embedded_images_excluded": 7,
+          "embedded_images_excluded": 8,
           "text_and_metadata_handling_counts": {}
         },
         {
@@ -471,8 +471,8 @@
         },
         {
           "file": "spr-run-02-capture-immobilization.xlsx",
-          "bytes": 37902,
-          "sha256": "df689e687465d955f5886c28e1dfe38544e178e522c0618a104db9dac6f5b948"
+          "bytes": 36225,
+          "sha256": "cfdf4bad22a73749bf3637e2c61914bd0086f71c917f0499a9cde53659702e09"
         },
         {
           "file": "spr-run-02-cov2-long-window.xlsx",
@@ -484,14 +484,15 @@
           "bytes": 449128,
           "sha256": "e54c42604c77be6d1acd14b7c139a7cf1169d36379ca0f384c8265af841ebc25"
         }
-      ]
+      ],
+      "capture_source": "Repeat measurement of the same samples, matched by ROI and ligand ID. Immobilization levels used for QC."
     },
     {
       "run_id": "run-03",
       "training_plate_index": 3,
       "archive": "spr-screen-run-03.zip",
-      "bytes": 953409,
-      "sha256": "279fe09e901f1ad95d90575a572a8db53dc86e87c2445b7210e602e4d8645ad2",
+      "bytes": 953573,
+      "sha256": "c274636cb7d5a49574fadd9603f7f6762df654832c2187a05caac1f167c6ea55",
       "workbook_exports": [
         {
           "type": "cov1-kinetics",
@@ -713,8 +714,8 @@
         },
         {
           "file": "spr-run-03-capture-immobilization.xlsx",
-          "bytes": 37477,
-          "sha256": "1b4d3f5c89537cf9b4843341188607b371665781a5003af5223a2c6ee4c7f0f0"
+          "bytes": 36036,
+          "sha256": "2a579f2d6faf76c6efb59727b96e7d2710c1a8ff8d90c6ce9ec173ce029821eb"
         },
         {
           "file": "spr-run-03-cov2-long-window.xlsx",
@@ -726,7 +727,8 @@
           "bytes": 601497,
           "sha256": "209ae3bfed54ee67bf705de52fd7836e3a7f0386ec5b62cbd54084ffcb8220dd"
         }
-      ]
+      ],
+      "capture_source": "Repeat measurement of the same samples, matched by ROI and ligand ID. Immobilization levels used for QC."
     }
   ]
 }
