@@ -1,6 +1,6 @@
 # Fitted classification and affinity models
 
-Start with the [model guide](../MODEL_CARD.md) for the input representation, model families, and evaluation design.
+Start with the [model guide](MODEL_CARD.md) for the input representation, model families, and evaluation design.
 
 | File | What it contains | When to use it |
 | --- | --- | --- |
