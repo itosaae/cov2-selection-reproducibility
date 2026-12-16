@@ -7,7 +7,7 @@ from sklearn.model_selection import KFold, GroupKFold, GridSearchCV
 from sklearn.svm import SVR
 from refit_affinity import encode
 root=Path(__file__).resolve().parent
-rows=json.loads((root/'training-datasets/affinity_training.json').read_text())
+rows=json.loads((root/'02-qc-datasets/affinity_training.json').read_text())
 v=[r['variant'] for r in rows]
 x=encode(v)
 a=np.array([list(s) for s in v])

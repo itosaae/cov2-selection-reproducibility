@@ -43,8 +43,8 @@ def pipeline(entry):
 
 
 def audit(root):
-    labels = json.loads((root / "training-datasets/classification_training.json").read_text(encoding="utf-8"))
-    models = json.loads((root / "fitted-models/model_catalog.json").read_text(encoding="utf-8"))["classifiers"]
+    labels = json.loads((root / "02-qc-datasets/classification_training.json").read_text(encoding="utf-8"))
+    models = json.loads((root / "04-fitted-models/model_catalog.json").read_text(encoding="utf-8"))["classifiers"]
     variants = [row["variant"] for row in labels]
     if len(variants) != 505 or len(set(variants)) != 505:
         raise ValueError("Expected 505 unique classification variants.")
@@ -54,7 +54,7 @@ def audit(root):
         raise ValueError("Expected all ten final classifier settings.")
 
     names = [TARGETS[m["target"]][1] + "_" + m["model"] for m in models]
-    with connect(root / "library-predictions-and-selection/selection.sqlite3") as db:
+    with connect(root / "05-library-predictions/selection.sqlite3") as db:
         rows = db.execute(f"SELECT variant, {', '.join(names)} FROM library_predictions ORDER BY variant").fetchall()
     x_train = sequence_matrix(variants)
     x_library = sequence_matrix([row[0] for row in rows])
