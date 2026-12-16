@@ -6,7 +6,7 @@ from scipy.sparse.csgraph import connected_components
 from sklearn.model_selection import KFold, GroupKFold, GridSearchCV
 from sklearn.svm import SVR
 from refit_affinity import encode
-root=Path(__file__).resolve().parent
+root=Path(__file__).resolve().parents[1]
 rows=json.loads((root/'02-qc-datasets/affinity_training.json').read_text())
 v=[r['variant'] for r in rows]
 x=encode(v)
