@@ -25,7 +25,7 @@ class TestSelection(unittest.TestCase):
     def test_affinity_training_snapshot(self):
         manifest = json.loads(DEFAULT_DB.with_name("manifest.json").read_text(encoding="utf-8"))
         source = manifest["affinity_training"]
-        training = (HERE / "training-datasets" / source["filename"]).read_bytes()
+        training = (HERE / "02-qc-datasets" / source["filename"]).read_bytes()
         self.assertEqual(hashlib.sha256(training).hexdigest(), source["sha256"])
         rows = json.loads(training)
         self.assertEqual(len(rows), source["records"])
