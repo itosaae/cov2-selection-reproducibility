@@ -9,5 +9,4 @@ Data and code accompanying *Quantitative experimental binding landscapes enable 
 | [03-model-evaluation](03-model-evaluation/) | Held-out predictions, performance metrics, encoding comparisons and learning curves. |
 | [04-fitted-models](04-fitted-models/) | Final classifiers, affinity regressor and model settings. |
 | [05-library-predictions](05-library-predictions/) | Predictions for the enumerated library and the ranked candidates. |
-
-The repository root contains the analysis scripts and Python requirements. The [model guide](MODEL_CARD.md) describes the models and evaluation. The [reproducibility tests](reproducibility-tests/) check the candidate ranking.
+| [scripts](scripts/) | Python code and instructions for reproducing the analyses. |
