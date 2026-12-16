@@ -14,16 +14,16 @@ from sklearn.metrics import average_precision_score, matthews_corrcoef, roc_auc_
 
 ROOT = Path(__file__).resolve().parent
 ARTIFACTS = {
-    "selection.sqlite3": "library-predictions-and-selection",
-    "manifest.json": "library-predictions-and-selection",
-    "publication_manifest.json": "library-predictions-and-selection",
-    "affinity_training.json": "training-datasets",
-    "classification_training.json": "training-datasets",
-    "fitted_models.zip": "fitted-models",
-    "model_catalog.json": "fitted-models",
-    "affinity_oof.json": "held-out-model-evaluation",
-    "classification_oof.json": "held-out-model-evaluation",
-    "evaluation_metrics.json": "held-out-model-evaluation",
+    "selection.sqlite3": "05-library-predictions",
+    "manifest.json": "05-library-predictions",
+    "publication_manifest.json": "05-library-predictions",
+    "affinity_training.json": "02-qc-datasets",
+    "classification_training.json": "02-qc-datasets",
+    "fitted_models.zip": "04-fitted-models",
+    "model_catalog.json": "04-fitted-models",
+    "affinity_oof.json": "03-model-evaluation",
+    "classification_oof.json": "03-model-evaluation",
+    "evaluation_metrics.json": "03-model-evaluation",
 }
 
 
@@ -62,7 +62,7 @@ def main():
         for a,b in combinations(mapping, 2):
             if sum(i != j for i,j in zip(a,b)) <= 1:
                 check(mapping[a] == mapping[b], "Close sequences cross outer folds")
-    with (ROOT/"held-out-model-evaluation/classification-outer-folds.csv").open() as handle:
+    with (ROOT/"03-model-evaluation/classification-outer-folds.csv").open() as handle:
         rows = list(csv.DictReader(handle))
     folds = {f"Co{i}_binding": {r["variant"]: int(r[f"cov{i}_fold"]) for r in rows} for i in (1,2)}
     for mapping in folds.values():
@@ -105,7 +105,7 @@ def main():
     check(by_variant.keys() == affinity.keys(), "Incomplete held-out predictions")
     y = np.log10(list(affinity.values()))
     pred = np.array([by_variant[v] for v in affinity])
-    with (ROOT/"held-out-model-evaluation/learning-rows.csv").open() as f:
+    with (ROOT/"03-model-evaluation/learning-rows.csv").open() as f:
         learning = list(csv.DictReader(f))
     check(len(learning) == len({(r["task"],r["fraction"],r["outer_fold"]) for r in learning}) == 90 and all(r["repeat"]=="1" for r in learning), "Unexpected learning curve folds")
     reported = metrics["affinity_pooled_oof"]

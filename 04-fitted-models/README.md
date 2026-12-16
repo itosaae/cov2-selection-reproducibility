@@ -14,4 +14,4 @@ Start with the [model guide](../MODEL_CARD.md) for the input representation, mod
 - `affinity_regressor` describes the final CoV-2 RBF-SVR. It predicts log10(K_D in µM) and was fitted to 228 measured affinities.
 - `archive_member` and `sha256` identify and verify the corresponding fitted file in the ZIP.
 
-For model performance, open the [held-out evaluation results](../held-out-model-evaluation/) directly. The catalog's training-side tuning score and the manuscript's held-out metrics describe different stages of evaluation.
+For model performance, open the [held-out evaluation results](../03-model-evaluation/) directly. The catalog's training-side tuning score and the manuscript's held-out metrics describe different stages of evaluation.

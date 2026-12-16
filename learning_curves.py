@@ -13,7 +13,7 @@ from scipy.sparse.csgraph import connected_components
 def groups(v):
     a=np.array([list(s) for s in v])
     return connected_components((a[:,None,:]!=a).sum(2)<=1,directed=False)[1]
-src=Path('training-datasets')
+src=Path('02-qc-datasets')
 def load(name): return pd.DataFrame(json.loads((src/name).read_text()))
 def encode(variants):
     aa='ACDEFGHIKLMNPQRSTVWY'

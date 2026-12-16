@@ -79,8 +79,8 @@ def main():
     parser.add_argument('--jobs', type=int, default=1)
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
-    rows=sorted(json.loads((ROOT/'training-datasets/classification_training.json').read_text()),key=lambda r:r['variant'])
-    catalog=json.loads((ROOT/'fitted-models/model_catalog.json').read_text())['classifiers']
+    rows=sorted(json.loads((ROOT/'02-qc-datasets/classification_training.json').read_text()),key=lambda r:r['variant'])
+    catalog=json.loads((ROOT/'04-fitted-models/model_catalog.json').read_text())['classifiers']
     variants=[r['variant'] for r in rows]
     assert len(variants)==len(set(variants))==505
     x=sequence_matrix(variants)
