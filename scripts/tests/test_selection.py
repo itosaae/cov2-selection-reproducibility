@@ -3,7 +3,7 @@ import json
 import math
 import unittest
 
-from reproduce_selection import DEFAULT_DB, HERE, connect, reproduce
+from scripts.reproduce_selection import DEFAULT_DB, HERE, connect, reproduce
 
 
 class TestSelection(unittest.TestCase):

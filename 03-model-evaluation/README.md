@@ -8,4 +8,4 @@ Within each analysis cohort, connected components of five-residue sequences diff
 | [affinity_oof.json](affinity_oof.json) | 228 rows, one held-out prediction per variant, with `repeat`, `outer_fold`, and predicted log10(K_D in µM). Join on `variant` to [measured K_D](../02-qc-datasets/affinity_training.json). |
 | [evaluation_metrics.json](evaluation_metrics.json) | Pooled classification metrics by antigen and model family, selected fold means and SDs, and regression metrics calculated from individual held-out log predictions. |
 
-See the [evaluation methods](../MODEL_CARD.md#how-evaluation-is-recorded). These data are not prospective experimental validation outcomes.
+See the [evaluation methods](../04-fitted-models/MODEL_CARD.md#how-evaluation-is-recorded). These data are not prospective experimental validation outcomes.

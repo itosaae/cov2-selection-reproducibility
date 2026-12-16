@@ -14,7 +14,7 @@ from xgboost import XGBClassifier
 
 from reproduce_selection import FAMILIES, connect
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 MODELS = {
     "additive_logistic": LogisticRegression,
     "pairwise_logistic": LogisticRegression,

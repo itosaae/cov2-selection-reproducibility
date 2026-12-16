@@ -19,7 +19,7 @@ from sklearn.model_selection import GridSearchCV, StratifiedKFold, cross_val_pre
 from refit_classification import sequence_matrix, pipeline, TARGETS
 
 SEED = 20260821
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 GRID = {
     'additive_logistic': {'model__C':[.03,.1,.3,1.], 'model__class_weight':[None,'balanced']},
     'pairwise_logistic': [{'model__penalty':['l1'], 'model__C':[.03,.1,.3,1.]},

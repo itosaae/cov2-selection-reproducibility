@@ -19,4 +19,4 @@ Fourteen of the 1,799 retained variants appeared in at least one training datase
 
 The [SQLite database](selection.sqlite3) contains the ten classifier decisions and predicted affinity for every sequence in the `library_predictions` table. The `reference_ranking` table records the ranks of all 1,799 retained variants. The [selection manifest](manifest.json) contains the expected counts and database checksum.
 
-From the [repository root](../README.md), run `python3 reproduce_selection.py --top 10` to recalculate the votes, verify the full ranking and print the first ten rows.
+From the [repository root](../README.md), run `python3 scripts/reproduce_selection.py --top 10` to recalculate the votes, verify the full ranking and print the first ten rows.

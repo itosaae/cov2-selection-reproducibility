@@ -12,7 +12,7 @@ import numpy as np
 from scipy.stats import spearmanr
 from sklearn.metrics import average_precision_score, matthews_corrcoef, roc_auc_score, root_mean_squared_error
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = {
     "selection.sqlite3": "05-library-predictions",
     "manifest.json": "05-library-predictions",

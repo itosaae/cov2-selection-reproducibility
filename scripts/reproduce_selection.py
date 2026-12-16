@@ -6,7 +6,7 @@ import math
 import sqlite3
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 DEFAULT_DB = HERE / "05-library-predictions" / "selection.sqlite3"
 FAMILIES = ("additive_logistic", "pairwise_logistic", "extra_trees", "xgboost", "rbf_svm")
 VOTE_SQL = " + ".join(f"(co2_{m} = 1 AND co1_{m} = 0)" for m in FAMILIES)
