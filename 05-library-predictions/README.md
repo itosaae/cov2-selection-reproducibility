@@ -1,5 +1,7 @@
 # Table 3. Candidates ranked by predicted SARS-CoV-2 affinity
 
+Open [ranked_candidates.csv](ranked_candidates.csv) to see all 1,799 candidates in rank order. Each row lists the CDR-L1 sequence, the number of selectivity votes (out of five), and the predicted SARS-CoV-2 affinity as both log₁₀(Kᴅ/µM) and Kᴅ in µM.
+
 Each classifier family contributed one vote when its two classifiers predicted binding to SARS-CoV-2 and no binding to SARS-CoV-1. Of 72,000 variants, 1,799 received at least four votes. These were ranked by increasing predicted log₁₀(Kᴅ/µM), with ties resolved by alphabetical sequence order. The table reports the back-transformed predictions in µM.
 
 | Rank | CDR-L1 variant | Selectivity votes | Predicted SARS-CoV-2 Kᴅ (µM) |
