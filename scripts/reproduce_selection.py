@@ -1,4 +1,4 @@
-"""Reproduce the reported ranking from the frozen classifier and affinity predictions."""
+"""Reproduce the standardized reanalysis ranking from the frozen classifier and affinity predictions."""
 
 import argparse
 import json
@@ -35,6 +35,8 @@ def reproduce(path=DEFAULT_DB):
         expected = db.execute("""
             SELECT rank, variant FROM reference_ranking ORDER BY rank
         """).fetchall()
+    if any(not math.isfinite(r[2]) for r in ranked):
+        raise ValueError("Missing or invalid log affinity")
     observed = [(i, row[0]) for i, row in enumerate(ranked, 1)]
     if len(observed) != manifest["at_least_4_votes"] or observed != expected:
         raise ValueError("The reconstructed ranking does not match the complete reference.")

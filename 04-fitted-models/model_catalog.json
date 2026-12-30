@@ -547,15 +547,16 @@
     "model": "rbf_svr",
     "estimator_class": "SVR",
     "preprocessing": [
-      "onehot"
+      "onehot",
+      "StandardScaler"
     ],
     "estimator_params": {
-      "C": 10.0,
+      "C": 10,
       "cache_size": 200,
       "coef0": 0.0,
       "degree": 3,
       "epsilon": 0.1,
-      "gamma": 0.01,
+      "gamma": 0.001,
       "kernel": "rbf",
       "max_iter": -1,
       "shrinking": true,
@@ -563,12 +564,12 @@
       "verbose": false
     },
     "selected_params": {
-      "model__C": 10.0,
+      "model__C": 10,
       "model__epsilon": 0.1,
-      "model__gamma": 0.01
+      "model__gamma": 0.001
     },
     "training_n": 228,
     "archive_member": "actual_kd_rbf_svr_final.joblib",
-    "sha256": "041b2e6e93d2aab5d8984df6efb764a2a794a664f150e4404facc051543983b3"
+    "sha256": "eb982b588fbbf5b980db63c82d49f756a5a87b67823c22776adca18ee2138683"
   }
 }
