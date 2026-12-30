@@ -3,1368 +3,1368 @@
     "variant": "DEDLF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.3961818724824858
+    "predicted_log10_kd_um": 0.44553409727274174
   },
   {
     "variant": "DNLVN",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.40464067703740514
+    "predicted_log10_kd_um": 0.4834407782728083
   },
   {
     "variant": "DNNSG",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.6756812164199844
+    "predicted_log10_kd_um": 0.7356805035927794
   },
   {
     "variant": "DSWSN",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.9536173077990698
+    "predicted_log10_kd_um": 0.8333564974522212
   },
   {
     "variant": "EAASF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.007323418611323906
+    "predicted_log10_kd_um": 0.05979595922693903
   },
   {
     "variant": "FNNAS",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7163207594611377
+    "predicted_log10_kd_um": 0.6967491907938128
   },
   {
     "variant": "FNSIS",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7155603164445418
+    "predicted_log10_kd_um": 0.7171892064262323
   },
   {
     "variant": "FRWLT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.080603161837574
+    "predicted_log10_kd_um": 0.9444298420521565
   },
   {
     "variant": "FSAAD",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.1592258668636404
+    "predicted_log10_kd_um": 1.0440997923570787
   },
   {
     "variant": "GDTVA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.5254253966898373
+    "predicted_log10_kd_um": 0.5510471714643841
   },
   {
     "variant": "GEAIA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.764267284175853
+    "predicted_log10_kd_um": 0.6984980828639226
   },
   {
     "variant": "GGAAE",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.5429096050671045
+    "predicted_log10_kd_um": 0.5455166664609559
   },
   {
     "variant": "GGGSA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.975445614375619
+    "predicted_log10_kd_um": 1.0178849013867066
   },
   {
     "variant": "GKTAA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.21905521053358457
+    "predicted_log10_kd_um": 0.3024947502680051
   },
   {
     "variant": "GSGVT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.45037484750854617
+    "predicted_log10_kd_um": 0.5184197263127162
   },
   {
     "variant": "GTTSA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.38088429085544073
+    "predicted_log10_kd_um": 0.4524631307873712
   },
   {
     "variant": "GYGVT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.23045713357060804
+    "predicted_log10_kd_um": 0.20745956592622128
   },
   {
     "variant": "GYNST",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.2617577128878553
+    "predicted_log10_kd_um": 0.24631011311947404
   },
   {
     "variant": "GYYLT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": -0.009714441599238954
+    "predicted_log10_kd_um": -0.15228129152712722
   },
   {
     "variant": "KKYAT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.6052334294924921
+    "predicted_log10_kd_um": 0.5243430015428145
   },
   {
     "variant": "KYGVA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.9503324301483336
+    "predicted_log10_kd_um": 0.8561942991098027
   },
   {
     "variant": "KYGVT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.6800742692890951
+    "predicted_log10_kd_um": 0.5772562956270482
   },
   {
     "variant": "NAGVN",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.5144086714416957
+    "predicted_log10_kd_um": 0.5109799614293451
   },
   {
     "variant": "NERSF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.111362623134775
+    "predicted_log10_kd_um": 1.0797542938058764
   },
   {
     "variant": "NERSV",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.4218498778157431
+    "predicted_log10_kd_um": 1.384000283553666
   },
   {
     "variant": "NGWAA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.4490528367915814
+    "predicted_log10_kd_um": 1.221284754664262
   },
   {
     "variant": "NNYIE",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.4566796637033852
+    "predicted_log10_kd_um": 0.5636720977058653
   },
   {
     "variant": "NRTAV",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.21909663821621683
+    "predicted_log10_kd_um": 0.2569185926491051
   },
   {
     "variant": "NRTFA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.49870357330494
+    "predicted_log10_kd_um": 0.4887298043130761
   },
   {
     "variant": "NTTLF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": -0.18235229763487915
+    "predicted_log10_kd_um": -0.2426995194938737
   },
   {
     "variant": "RGNVF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7844355665557352
+    "predicted_log10_kd_um": 0.7962226073783163
   },
   {
     "variant": "RSAFG",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.0259122423441496
+    "predicted_log10_kd_um": 0.9192946376312113
   },
   {
     "variant": "RSGSF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.6954878181560283
+    "predicted_log10_kd_um": 0.6961351712898054
   },
   {
     "variant": "SASLD",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.607635352189135
+    "predicted_log10_kd_um": 0.6837788270706516
   },
   {
     "variant": "SEAFA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.9917235046825802
+    "predicted_log10_kd_um": 0.8952058614620859
   },
   {
     "variant": "SIGVS",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.8864007546201292
+    "predicted_log10_kd_um": 0.8886128836965378
   },
   {
     "variant": "SKDIA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.9364057865604979
+    "predicted_log10_kd_um": 1.1050006007321913
   },
   {
     "variant": "SKSSA",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7971313037422086
+    "predicted_log10_kd_um": 0.8514310034296122
   },
   {
     "variant": "SNGFS",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7065922499225247
+    "predicted_log10_kd_um": 0.6130275500745255
   },
   {
     "variant": "TDDLG",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.100122271080378
+    "predicted_log10_kd_um": 1.1610745007245602
   },
   {
     "variant": "TGYSF",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.9271424908532852
+    "predicted_log10_kd_um": 0.8083565684068903
   },
   {
     "variant": "TGYSV",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.291022524294828
+    "predicted_log10_kd_um": 1.1204842334426623
   },
   {
     "variant": "TKTSS",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.7079888608335537
+    "predicted_log10_kd_um": 0.6641837099714953
   },
   {
     "variant": "TRGAG",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.2273702938146422
+    "predicted_log10_kd_um": 1.0074194083387795
   },
   {
     "variant": "YAASN",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 0.6126714344063571
+    "predicted_log10_kd_um": 0.6577162893975329
   },
   {
     "variant": "YTWLT",
     "repeat": 1,
     "outer_fold": 1,
-    "predicted_log10_kd_um": 1.05263605901158
+    "predicted_log10_kd_um": 0.830707030008487
   },
   {
     "variant": "DDRIA",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.8267070560708236
+    "predicted_log10_kd_um": 0.9636608747042856
   },
   {
     "variant": "DERIF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7243695269846369
+    "predicted_log10_kd_um": 0.6612776729866936
   },
   {
     "variant": "DESAV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.474534428077008
+    "predicted_log10_kd_um": 0.40867532679426355
   },
   {
     "variant": "DESSV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.8264894286252614
+    "predicted_log10_kd_um": 0.6631928588189191
   },
   {
     "variant": "DNWVF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.5460617277194733
+    "predicted_log10_kd_um": 0.46216313061318126
   },
   {
     "variant": "DSLLF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.17679175773679146
+    "predicted_log10_kd_um": 0.22152290394972862
   },
   {
     "variant": "EISSF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.38364691968748255
+    "predicted_log10_kd_um": 0.34753104648611877
   },
   {
     "variant": "ETRVS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6174362645657425
+    "predicted_log10_kd_um": 0.6318724019597641
   },
   {
     "variant": "EYTLT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": -0.19961314237579808
+    "predicted_log10_kd_um": -0.20034910486519442
   },
   {
     "variant": "FNASS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6311593089107552
+    "predicted_log10_kd_um": 0.6179851259546723
   },
   {
     "variant": "GDTLL",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.108798623965771
+    "predicted_log10_kd_um": 0.277827551353397
   },
   {
     "variant": "GENAE",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6510959108449398
+    "predicted_log10_kd_um": 0.6519091962663408
   },
   {
     "variant": "GGAFV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7116725594175944
+    "predicted_log10_kd_um": 0.5816500825058377
   },
   {
     "variant": "GKAIG",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6659050091979586
+    "predicted_log10_kd_um": 0.674657963613317
   },
   {
     "variant": "GNTLL",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.11990166905835165
+    "predicted_log10_kd_um": 0.2046103831039796
   },
   {
     "variant": "GRGSS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.49120107612308694
+    "predicted_log10_kd_um": 0.4466073577990868
   },
   {
     "variant": "GSTIA",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.46161023786275757
+    "predicted_log10_kd_um": 0.48752425105342856
   },
   {
     "variant": "KSTFF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.38593391505405195
+    "predicted_log10_kd_um": 0.4265983437457255
   },
   {
     "variant": "NANSF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.3868746900692
+    "predicted_log10_kd_um": 0.29543299246491594
   },
   {
     "variant": "NAYLS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.17903103450031677
+    "predicted_log10_kd_um": 0.11279125076916441
   },
   {
     "variant": "NETVN",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.5011125415359816
+    "predicted_log10_kd_um": 0.38285220653405894
   },
   {
     "variant": "NKTLA",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.39122375604010995
+    "predicted_log10_kd_um": 0.4102741002950181
   },
   {
     "variant": "NKWIE",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 1.2474095575022972
+    "predicted_log10_kd_um": 1.1367460726388474
   },
   {
     "variant": "NLLLN",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.3214391912425356
+    "predicted_log10_kd_um": 0.4496599043623726
   },
   {
     "variant": "NNSVF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.23240660599083562
+    "predicted_log10_kd_um": 0.0889615549880225
   },
   {
     "variant": "NNYLS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.02746556278844392
+    "predicted_log10_kd_um": 0.023396696990700017
   },
   {
     "variant": "NRAID",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.5574875970069899
+    "predicted_log10_kd_um": 0.6746359302449514
   },
   {
     "variant": "NSSIL",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6217355716384356
+    "predicted_log10_kd_um": 0.6375399894929519
   },
   {
     "variant": "NTGIT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.19304420362734875
+    "predicted_log10_kd_um": 0.2320763089839577
   },
   {
     "variant": "NTGLT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.0006393831344273515
+    "predicted_log10_kd_um": 0.061588770962146766
   },
   {
     "variant": "NYGIS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.11849911150480474
+    "predicted_log10_kd_um": 0.17273295509691144
   },
   {
     "variant": "NYWVV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.8630365385304711
+    "predicted_log10_kd_um": 0.7884484399122369
   },
   {
     "variant": "RSSLV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7013719290374304
+    "predicted_log10_kd_um": 0.6611283984628802
   },
   {
     "variant": "RTYAE",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.6279869401936352
+    "predicted_log10_kd_um": 0.6007504352379043
   },
   {
     "variant": "RYYLS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.3878052150132379
+    "predicted_log10_kd_um": 0.29210279879114687
   },
   {
     "variant": "SARFE",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 1.333439410591865
+    "predicted_log10_kd_um": 1.2747660032763866
   },
   {
     "variant": "SDYLS",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.12838276011585958
+    "predicted_log10_kd_um": 0.28185034715519386
   },
   {
     "variant": "SDYVN",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.43139074398465227
+    "predicted_log10_kd_um": 0.5115110715864069
   },
   {
     "variant": "SESFF",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.5896668310032516
+    "predicted_log10_kd_um": 0.5529924710847418
   },
   {
     "variant": "SKYFV",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.884495708877265
+    "predicted_log10_kd_um": 0.8105644697180416
   },
   {
     "variant": "SNYIG",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7952805864232089
+    "predicted_log10_kd_um": 0.7825972718870884
   },
   {
     "variant": "SNYIT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.3620529497753602
+    "predicted_log10_kd_um": 0.39770392782128483
   },
   {
     "variant": "TDYIT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.41151865427181034
+    "predicted_log10_kd_um": 0.5342859084133094
   },
   {
     "variant": "TKNIT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7123303438628831
+    "predicted_log10_kd_um": 0.7668228082289525
   },
   {
     "variant": "TYAFT",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.39318772035722055
+    "predicted_log10_kd_um": 0.37482055031142925
   },
   {
     "variant": "YIAFN",
     "repeat": 1,
     "outer_fold": 2,
-    "predicted_log10_kd_um": 0.7938650815990534
+    "predicted_log10_kd_um": 0.8662911351384657
   },
   {
     "variant": "DLTIA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.1948795773758324
+    "predicted_log10_kd_um": 0.4404798669819172
   },
   {
     "variant": "DNYLL",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.3317895821713487
+    "predicted_log10_kd_um": 0.3299067511889524
   },
   {
     "variant": "DTYFN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.19354488398898584
+    "predicted_log10_kd_um": 0.21895421342141752
   },
   {
     "variant": "EAALD",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.3278509473720993
+    "predicted_log10_kd_um": 0.37781244527421065
   },
   {
     "variant": "EDYAV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.5054009294558789
+    "predicted_log10_kd_um": 0.5072221543831835
   },
   {
     "variant": "EDYIL",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.8686742882282333
+    "predicted_log10_kd_um": 0.879057226014351
   },
   {
     "variant": "ELRAA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.9685615438932708
+    "predicted_log10_kd_um": 0.7961524421173131
   },
   {
     "variant": "ETNFG",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.9362854831532333
+    "predicted_log10_kd_um": 0.9245727761441445
   },
   {
     "variant": "ETYLD",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.5511069165353762
+    "predicted_log10_kd_um": 0.5149024517740304
   },
   {
     "variant": "FDASV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 1.0126078430605054
+    "predicted_log10_kd_um": 1.109920945386533
   },
   {
     "variant": "FGTLN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6581026158648738
+    "predicted_log10_kd_um": 0.719249047508555
   },
   {
     "variant": "FINAE",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.9738234689561912
+    "predicted_log10_kd_um": 0.953595433102524
   },
   {
     "variant": "GLNFL",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.9053624734439266
+    "predicted_log10_kd_um": 0.7857945243918081
   },
   {
     "variant": "GLNLN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.2584951124514673
+    "predicted_log10_kd_um": 0.4042328580626656
   },
   {
     "variant": "GYRVD",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.9751336753544108
+    "predicted_log10_kd_um": 0.8441854631474583
   },
   {
     "variant": "KALVN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 1.3484961996083658
+    "predicted_log10_kd_um": 1.2161044316288512
   },
   {
     "variant": "KNRLF",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6013236012741269
+    "predicted_log10_kd_um": 0.6183034741405725
   },
   {
     "variant": "KNTSE",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.8222561492700328
+    "predicted_log10_kd_um": 0.7156313503462803
   },
   {
     "variant": "KNYLF",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.2294153746401918
+    "predicted_log10_kd_um": 0.2932722091335416
   },
   {
     "variant": "NAASV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.40213783106589907
+    "predicted_log10_kd_um": 0.4445924599553184
   },
   {
     "variant": "NASAS",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.059117404421669684
+    "predicted_log10_kd_um": 0.12220749484095283
   },
   {
     "variant": "NLTIA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.4308830756036738
+    "predicted_log10_kd_um": 0.5427142352762431
   },
   {
     "variant": "NRYLA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6518889295382883
+    "predicted_log10_kd_um": 0.6791002469637244
   },
   {
     "variant": "NSALD",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.5795848334460155
+    "predicted_log10_kd_um": 0.5864494175307052
   },
   {
     "variant": "NSSLG",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.8154889963053465
+    "predicted_log10_kd_um": 0.8300381748114114
   },
   {
     "variant": "NSTIT",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.2693630895566571
+    "predicted_log10_kd_um": 0.2665985406863949
   },
   {
     "variant": "NYASV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.17415940322803503
+    "predicted_log10_kd_um": 0.29631771186787426
   },
   {
     "variant": "RYAAF",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": -0.1506499741403683
+    "predicted_log10_kd_um": 0.03184787291702462
   },
   {
     "variant": "RYASF",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": -0.004226146511796869
+    "predicted_log10_kd_um": 0.10462810750986451
   },
   {
     "variant": "RYAST",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.21161501920611558
+    "predicted_log10_kd_um": 0.2548257231580501
   },
   {
     "variant": "SAAIA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6860243781214163
+    "predicted_log10_kd_um": 0.7533464338013893
   },
   {
     "variant": "SAALG",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.681072548640462
+    "predicted_log10_kd_um": 0.7203541737956722
   },
   {
     "variant": "SGRAV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 1.1136945415686923
+    "predicted_log10_kd_um": 1.1114803434357612
   },
   {
     "variant": "SSAVD",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 1.0264880116871162
+    "predicted_log10_kd_um": 0.94031584954621
   },
   {
     "variant": "SSGAL",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.7866631377323033
+    "predicted_log10_kd_um": 0.738245576961594
   },
   {
     "variant": "SSGVF",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.44550505290097553
+    "predicted_log10_kd_um": 0.42825984165979314
   },
   {
     "variant": "STDAE",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6591655840801881
+    "predicted_log10_kd_um": 1.2112246555324242
   },
   {
     "variant": "STSID",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.91739684286943
+    "predicted_log10_kd_um": 0.9227803334253224
   },
   {
     "variant": "STWIN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6770666924976875
+    "predicted_log10_kd_um": 0.704890614341207
   },
   {
     "variant": "SYLFN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.7248167243409608
+    "predicted_log10_kd_um": 0.6511961390923868
   },
   {
     "variant": "TAALG",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.5913240019812772
+    "predicted_log10_kd_um": 0.6596010150522822
   },
   {
     "variant": "TEWSS",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 1.1154470221798243
+    "predicted_log10_kd_um": 1.1290563994964717
   },
   {
     "variant": "TKAIA",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6632963069061267
+    "predicted_log10_kd_um": 0.7549841454508481
   },
   {
     "variant": "TLGFS",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.516113471290432
+    "predicted_log10_kd_um": 0.5346510250798968
   },
   {
     "variant": "TLGLN",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.4499015322294554
+    "predicted_log10_kd_um": 0.5347038771163053
   },
   {
     "variant": "TRSLL",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.8354394206355243
+    "predicted_log10_kd_um": 0.84995023764702
   },
   {
     "variant": "YYNAV",
     "repeat": 1,
     "outer_fold": 3,
-    "predicted_log10_kd_um": 0.6939621845213019
+    "predicted_log10_kd_um": 0.7525189671486685
   },
   {
     "variant": "DDTVG",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.649306518628894
+    "predicted_log10_kd_um": 0.6636218822409267
   },
   {
     "variant": "DINVN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.3697947435708376
+    "predicted_log10_kd_um": 0.3442741034364156
   },
   {
     "variant": "DKWVL",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 1.0007929805069893
+    "predicted_log10_kd_um": 1.079366962223022
   },
   {
     "variant": "DNLAS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.16650933451821814
+    "predicted_log10_kd_um": 0.2140523981161575
   },
   {
     "variant": "DNSFL",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.5114695596574539
+    "predicted_log10_kd_um": 0.5164741193281949
   },
   {
     "variant": "DNTLE",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.15241190028189444
+    "predicted_log10_kd_um": 0.14364232047952097
   },
   {
     "variant": "DRNVN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.3771575635922311
+    "predicted_log10_kd_um": 0.37812411207435814
   },
   {
     "variant": "EEALA",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.47963175429749355
+    "predicted_log10_kd_um": 0.4529138479984218
   },
   {
     "variant": "EEALT",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.23746310224162248
+    "predicted_log10_kd_um": 0.21365109068510746
   },
   {
     "variant": "EENFN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.7089363426118444
+    "predicted_log10_kd_um": 0.6568739397800432
   },
   {
     "variant": "EKTFD",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.8289982967433931
+    "predicted_log10_kd_um": 0.7688224799999002
   },
   {
     "variant": "ESRAS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.5907356020892981
+    "predicted_log10_kd_um": 0.5638357024439419
   },
   {
     "variant": "EYTVV",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.22899208119584402
+    "predicted_log10_kd_um": 0.17766870802658352
   },
   {
     "variant": "EYYST",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.16307564470980573
+    "predicted_log10_kd_um": 0.12764949314932195
   },
   {
     "variant": "FDRAT",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 1.149028484519321
+    "predicted_log10_kd_um": 1.2163068212569135
   },
   {
     "variant": "FTRLT",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.9694099605257238
+    "predicted_log10_kd_um": 1.0452077852950015
   },
   {
     "variant": "GAASS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.2793829767597445
+    "predicted_log10_kd_um": 0.26656307709899574
   },
   {
     "variant": "GDLLS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.31741412757662985
+    "predicted_log10_kd_um": 0.36819509748326995
   },
   {
     "variant": "GDWSA",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.988258490195504
+    "predicted_log10_kd_um": 1.0993558372329852
   },
   {
     "variant": "GIYSV",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.39717440539987964
+    "predicted_log10_kd_um": 0.3989527866407103
   },
   {
     "variant": "GNLLN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.30474796177822433
+    "predicted_log10_kd_um": 0.3442569960179054
   },
   {
     "variant": "GNYFA",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.40440817543460145
+    "predicted_log10_kd_um": 0.41889435480891923
   },
   {
     "variant": "GRLLS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.20703598726059824
+    "predicted_log10_kd_um": 0.2627174678079367
   },
   {
     "variant": "GRTLS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": -0.0424847236349295
+    "predicted_log10_kd_um": -0.039392824395873216
   },
   {
     "variant": "KASLE",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.6397397183851441
+    "predicted_log10_kd_um": 0.667432525328095
   },
   {
     "variant": "KKGAV",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.741516758881564
+    "predicted_log10_kd_um": 0.7146143845753714
   },
   {
     "variant": "KYLSS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.7041738172738415
+    "predicted_log10_kd_um": 0.7053024864140869
   },
   {
     "variant": "NELAT",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.6602060734411302
+    "predicted_log10_kd_um": 0.7007929939936623
   },
   {
     "variant": "NESVS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.6467496195009643
+    "predicted_log10_kd_um": 0.6813656528968436
   },
   {
     "variant": "NGTST",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.5157809162387059
+    "predicted_log10_kd_um": 0.5137371111189113
   },
   {
     "variant": "NGWVL",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 1.2284439884210399
+    "predicted_log10_kd_um": 1.3281588551419483
   },
   {
     "variant": "NRAFN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.28420765926836583
+    "predicted_log10_kd_um": 0.28635004250459595
   },
   {
     "variant": "NSNSV",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.6446774445374212
+    "predicted_log10_kd_um": 0.6319295352407494
   },
   {
     "variant": "NYGSL",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.8425134193406648
+    "predicted_log10_kd_um": 0.8195469390525844
   },
   {
     "variant": "RRTVS",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.5424837257470687
+    "predicted_log10_kd_um": 0.5448943203888146
   },
   {
     "variant": "RRYAV",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.4660929616716588
+    "predicted_log10_kd_um": 0.4569952341164556
   },
   {
     "variant": "RTGLL",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.8328246879815657
+    "predicted_log10_kd_um": 0.8045984359774915
   },
   {
     "variant": "SAYLF",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.21522253169604189
+    "predicted_log10_kd_um": 0.18120143272808975
   },
   {
     "variant": "SGTVG",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 1.0553083884431766
+    "predicted_log10_kd_um": 1.0532508494998596
   },
   {
     "variant": "SNTAN",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.4105979776417357
+    "predicted_log10_kd_um": 0.36346402355653495
   },
   {
     "variant": "SRLAA",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.8078952689243774
+    "predicted_log10_kd_um": 0.8243083966588648
   },
   {
     "variant": "SRTFD",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.9751744298851579
+    "predicted_log10_kd_um": 0.9499683708437495
   },
   {
     "variant": "TNYLT",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 0.2662241740532105
+    "predicted_log10_kd_um": 0.27154092038604905
   },
   {
     "variant": "YNRIE",
     "repeat": 1,
     "outer_fold": 4,
-    "predicted_log10_kd_um": 1.2829207511271203
+    "predicted_log10_kd_um": 1.3372351894745322
   },
   {
     "variant": "DDRAS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.6062151409146889
+    "predicted_log10_kd_um": 0.6221186005255992
   },
   {
     "variant": "DESIE",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5559361325959318
+    "predicted_log10_kd_um": 0.5904718957036956
   },
   {
     "variant": "DGSSS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5488862991634564
+    "predicted_log10_kd_um": 0.5909285112700111
   },
   {
     "variant": "DRTIV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.254004237219139
+    "predicted_log10_kd_um": 0.33973514014639505
   },
   {
     "variant": "DSRAV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 1.0630199314488844
+    "predicted_log10_kd_um": 0.8950958368312887
   },
   {
     "variant": "DSTAV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.2786043783124117
+    "predicted_log10_kd_um": 0.3067786077863268
   },
   {
     "variant": "DYYSE",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.29941330922976694
+    "predicted_log10_kd_um": 0.36364736376033235
   },
   {
     "variant": "ELSAS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.11416759454473746
+    "predicted_log10_kd_um": 0.15334980333906212
   },
   {
     "variant": "ENTAS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": -0.2971668107423794
+    "predicted_log10_kd_um": -0.07229850403127402
   },
   {
     "variant": "ERSVG",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5519912831048048
+    "predicted_log10_kd_um": 0.5997286666260024
   },
   {
     "variant": "ESRLT",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.704473145274036
+    "predicted_log10_kd_um": 0.640882559248519
   },
   {
     "variant": "ESTAV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.20701791562280958
+    "predicted_log10_kd_um": 0.2876256885938131
   },
   {
     "variant": "FNNIF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5952790154333764
+    "predicted_log10_kd_um": 0.5431768104967676
   },
   {
     "variant": "FNTSV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.9028971528396678
+    "predicted_log10_kd_um": 0.7740554135488151
   },
   {
     "variant": "GAYVL",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.8126440517349167
+    "predicted_log10_kd_um": 0.715141008379742
   },
   {
     "variant": "GDAFG",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.4723275284988022
+    "predicted_log10_kd_um": 0.498388556197348
   },
   {
     "variant": "GKYVL",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.7787043816112098
+    "predicted_log10_kd_um": 0.7250625448090482
   },
   {
     "variant": "GNNIN",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.3468057043756558
+    "predicted_log10_kd_um": 0.37439282962056053
   },
   {
     "variant": "GNSAT",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": -0.06464696726695218
+    "predicted_log10_kd_um": 0.07308480585163757
   },
   {
     "variant": "GNYST",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.4788010332123547
+    "predicted_log10_kd_um": 0.32611252954254244
   },
   {
     "variant": "GRGLV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.47147711902645945
+    "predicted_log10_kd_um": 0.42465755394269555
   },
   {
     "variant": "GTNSS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.35247166627299936
+    "predicted_log10_kd_um": 0.4168368605833681
   },
   {
     "variant": "KRAIN",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5667163900131948
+    "predicted_log10_kd_um": 0.6896905662810129
   },
   {
     "variant": "KTGFL",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 1.0952262376587074
+    "predicted_log10_kd_um": 1.0598456848578104
   },
   {
     "variant": "NDAVF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.06523472197684588
+    "predicted_log10_kd_um": 0.052222436088464885
   },
   {
     "variant": "NKGFE",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.45078995144903033
+    "predicted_log10_kd_um": 0.5595982064240683
   },
   {
     "variant": "NKSSF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.16617393939549552
+    "predicted_log10_kd_um": 0.24426377339051975
   },
   {
     "variant": "NRGFV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5558928500413836
+    "predicted_log10_kd_um": 0.5621356299897733
   },
   {
     "variant": "NTLST",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5871093128866796
+    "predicted_log10_kd_um": 0.5717802473593612
   },
   {
     "variant": "RDRAN",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.9763641628951593
+    "predicted_log10_kd_um": 0.9301540649068787
   },
   {
     "variant": "RIYSE",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 1.006691712089862
+    "predicted_log10_kd_um": 0.9257913130667581
   },
   {
     "variant": "RLASS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.7240679097527327
+    "predicted_log10_kd_um": 0.5608611061283617
   },
   {
     "variant": "RNGAL",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.9273669146724121
+    "predicted_log10_kd_um": 0.8057264434095324
   },
   {
     "variant": "RSDFD",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 1.4561719542040124
+    "predicted_log10_kd_um": 1.3167082078872927
   },
   {
     "variant": "SESVV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.8330256304298466
+    "predicted_log10_kd_um": 0.8440293401733048
   },
   {
     "variant": "SETVV",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.773543230180635
+    "predicted_log10_kd_um": 0.7537368792229573
   },
   {
     "variant": "SSSAA",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.9743881845901295
+    "predicted_log10_kd_um": 0.8776862051878378
   },
   {
     "variant": "STSFS",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.193125676334031
+    "predicted_log10_kd_um": 0.40405126966889005
   },
   {
     "variant": "TGTVT",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.7305989597721683
+    "predicted_log10_kd_um": 0.7038707181446215
   },
   {
     "variant": "TRAVF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.1795472294850129
+    "predicted_log10_kd_um": 0.3493107599091967
   },
   {
     "variant": "TSSLN",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.3697032662660169
+    "predicted_log10_kd_um": 0.5396100474321874
   },
   {
     "variant": "YEYLT",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.5932381800878451
+    "predicted_log10_kd_um": 0.5822453735742992
   },
   {
     "variant": "YGRIA",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 1.7481189441559635
+    "predicted_log10_kd_um": 1.633566343366995
   },
   {
     "variant": "YNGLF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.10665979442055529
+    "predicted_log10_kd_um": 0.28424970902049007
   },
   {
     "variant": "YTGLF",
     "repeat": 1,
     "outer_fold": 5,
-    "predicted_log10_kd_um": 0.183388871708568
+    "predicted_log10_kd_um": 0.26987381061354343
   }
 ]

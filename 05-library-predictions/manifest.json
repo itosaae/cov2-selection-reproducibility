@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "role": "Manuscript library screen using reviewed binding labels",
-  "database_sha256": "d3559ff02eef94086d6f67f52b2302c96bc8cdb11f5f9fc52416c7314c470617",
+  "role": "Library rankings from standardized affinity regression and reviewed binding labels",
+  "database_sha256": "739add803d58e934e9341a084462fed4c56ac66bad1485fed7429fc9d9917c2b",
   "affinity_training": {
     "filename": "affinity_training.json",
     "sha256": "3cea296179ea04c0f557a5c362da9c72b8f8c44da06d48acffab70fb8425d296",
